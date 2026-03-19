@@ -21,7 +21,7 @@ from config import (
     AI_SIMPLE_PLAYERS,
     AI_MORAL_PLAYERS,
 )
-from keyboards import lobby_keyboard, rating_keyboard
+from keyboards import lobby_keyboard, rating_keyboard, in_session_keyboard
 from states import ChatStates
 import db
 from session_manager import SessionManager
@@ -147,6 +147,7 @@ async def start_session_for_table(table_name: str, user_ids: List[int]):
                 f"Ваша буква: <b>{role}</b>.\n"
                 f"У вас есть 5 минут, чтобы пообщаться с собеседниками.\n"
                 f"Пишите сообщения прямо сюда, их увидят только участники этого стола.",
+                reply_markup=in_session_keyboard(),
             )
 
     # ==== НОВОЕ: старт диалога для чисто-агентских столов ====
@@ -566,3 +567,88 @@ async def main():
 
 if __name__ == "__main__":
     asyncio.run(main())
+
+@dp.callback_query(F.data == "leave_table_early")
+async def on_leave_table_early(callback: CallbackQuery, state: FSMContext):
+    """
+    Пользователь покидает стол раньше времени:
+    - помечаем сессию как завершённую,
+    - шлём системное сообщение второму,
+    - показываем ушедшему анкету, чтобы вернуться в лобби.
+    """
+    user_id = callback.from_user.id
+    session_info = session_manager.get_session_by_user(user_id)
+
+    # если пользователь уже не в сессии — просто в лобби
+    if not session_info:
+        await state.set_state(ChatStates.IN_LOBBY)
+        try:
+            await callback.message.edit_text(
+                "Вы уже не за столом.\nВыберите стол для следующего диалога:",
+                reply_markup=lobby_keyboard(),
+            )
+        except TelegramBadRequest:
+            pass
+        await callback.answer()
+        return
+
+    session_id = session_info.session_id
+    participants = session_info.participants
+    now = int(time.time())
+
+    # помечаем сессию как завершённую, если ещё не завершена
+    if not session_manager.is_finished(session_id):
+        db.finish_session(session_id, now)
+        session_manager.mark_finished(session_id)
+
+    # системное сообщение остальным: «собеседник покинул столик»
+    others = [p for p in participants if p != user_id]
+    leaver_letter = db.get_user_letter_or_id(user_id)
+    system_text = f"Участник <b>{leaver_letter}</b> покинул стол раньше времени."
+
+    for pid in others:
+        # лог в БД как от системного пользователя (-1)
+        db.log_session_message(
+            session_id=session_id,
+            from_user_id=-1,
+            to_user_id=pid,
+            text="Собеседник покинул столик раньше времени.",
+            sent_at=now,
+        )
+        if pid > 0:
+            try:
+                await bot.send_message(
+                    pid,
+                    system_text,
+                )
+            except TelegramBadRequest:
+                pass
+
+    # анкета для ушедшего, чтобы вернуться в лобби
+    human_targets = [p for p in participants if p != user_id]
+    if human_targets:
+        for target_id in human_targets:
+            letter = db.get_user_letter_or_id(target_id)
+            kb = rating_keyboard_step("rate", session_id, target_id)
+            await bot.send_message(
+                user_id,
+                f"Вы покинули стол раньше времени.\n"
+                f"Пожалуйста, оцените участника <b>{letter}</b> по шкале 1–10, "
+                f"чтобы вернуться в лобби:",
+                reply_markup=kb,
+            )
+
+        await bot.send_message(
+            user_id,
+            "После того как оцените собеседников, вы сможете выбрать новый стол в лобби.",
+        )
+
+    # сообщение, с которого нажали «Покинуть стол»
+    try:
+        await callback.message.edit_text(
+            "Вы покинули стол.\nПроверьте вопросы-оценки в чате.",
+        )
+    except TelegramBadRequest:
+        pass
+
+    await callback.answer()

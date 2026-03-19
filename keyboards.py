@@ -25,6 +25,15 @@ def lobby_keyboard() -> InlineKeyboardMarkup:
 
     return InlineKeyboardMarkup(inline_keyboard=rows)
 
+def in_session_keyboard() -> InlineKeyboardMarkup:
+    """
+    Клавиатура, когда пользователь уже за столом.
+    Пока только одна кнопка — ранний выход.
+    """
+    rows = [
+        [InlineKeyboardButton(text="🚪 Покинуть стол", callback_data="leave_table_early")]
+    ]
+    return InlineKeyboardMarkup(inline_keyboard=rows)
 
 def rating_keyboard(session_id: int, target_user_id: int) -> InlineKeyboardMarkup:
     buttons = []
