@@ -37,3 +37,19 @@ def rating_keyboard(session_id: int, target_user_id: int) -> InlineKeyboardMarku
         )
     rows = [buttons[:5], buttons[5:]]
     return InlineKeyboardMarkup(inline_keyboard=rows)
+
+def rating_keyboard_step(prefix: str, session_id: int, target_user_id: int) -> InlineKeyboardMarkup:
+    """
+    prefix: 'rate', 'ratehuman', 'ratelead'
+    callback_data: f'{prefix}:{session_id}:{target_user_id}:{score}'
+    """
+    buttons = []
+    for i in range(1, 11):
+        buttons.append(
+            InlineKeyboardButton(
+                text=str(i),
+                callback_data=f"{prefix}:{session_id}:{target_user_id}:{i}",
+            )
+        )
+    rows = [buttons[:5], buttons[5:]]
+    return InlineKeyboardMarkup(inline_keyboard=rows)

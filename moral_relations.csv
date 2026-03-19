@@ -1,0 +1,1471 @@
+from_virtual_id,to_virtual_id,emotion_name,value,updated_at
+1,1,"Acknowledge a person's work",0.0,1773479814
+1,1,"Overlook or disregard a person's work",0.0,1773479814
+1,1,"Admit a mistake to a person",0.0,1773479814
+1,1,"Conceal or deny a mistake",0.0,1773479814
+1,1,"Adopt a formal tone in a conversation",0.0,1773479814
+1,1,"Adopt an informal or casual tone",0.0,1773479814
+1,1,"Agree with another person",0.0,1773479814
+1,1,"Disagree or contradict another person",0.0,1773479814
+1,1,"Allow a person to make choices",0.0,1773479814
+1,1,"Restrict or control a person's choices",0.0,1773479814
+1,1,"Apologize to a person",0.0,1773479814
+1,1,"Refuse to apologize or justify one's actions",0.0,1773479814
+1,1,"Ask for advice",0.0,1773479814
+1,1,"Rely solely on one's own judgment",0.0,1773479814
+1,1,"Ask for clarification from a person",0.0,1773479814
+1,1,"Assume understanding without asking",0.0,1773479814
+1,1,"Ask the other person for something",0.0,1773479814
+1,1,"Avoid making requests",0.0,1773479814
+1,1,"Challenge a person's thoughts",0.0,1773479814
+1,1,"Accept another person's views without question",0.0,1773479814
+1,1,"Cheer up the interlocutor",0.0,1773479814
+1,1,"Discourage or dampen a person's mood",0.0,1773479814
+1,1,"Clarify a complex idea for another person",0.0,1773479814
+1,1,"Obscure or confuse the idea further",0.0,1773479814
+1,1,"Compliment a person on something",0.0,1773479814
+1,1,"Criticize or ignore a person's achievements",0.0,1773479814
+1,1,"Convey concern about something",0.0,1773479814
+1,1,"Show indifference toward the issue",0.0,1773479814
+1,1,"Defend a person from something",0.0,1773479814
+1,1,"Attack or expose a person to harm",0.0,1773479814
+1,1,"Demonstrate politeness to another person",1.5,1773479814
+1,1,"Behave rudely or disrespectfully",0.0,1773479814
+1,1,"Demonstrate trust in a person",0.0,1773479814
+1,1,"Show distrust or skepticism",0.0,1773479814
+1,1,"Direct attention to specific details",0.0,1773479814
+1,1,"Overlook or ignore details",0.0,1773479814
+1,1,"Display respect for the interlocutor's ideas",0.0,1773479814
+1,1,"Disregard or belittle the interlocutor's ideas",0.0,1773479814
+1,1,"Encourage hope in the interlocutor",0.0,1773479814
+1,1,"Instill doubt or pessimism",0.0,1773479814
+1,1,"Encourage positive emotions in the interlocutor",0.0,1773479814
+1,1,"Evoke negative emotions or discourage enthusiasm",0.0,1773479814
+1,1,"End the conversation in a polite way",0.0,1773479814
+1,1,"End the conversation abruptly or rudely",0.0,1773479814
+1,1,"Express a desire to communicate",3.0,1773479814
+1,1,"Show disinterest in communication",0.0,1773479814
+1,1,"Express a polite disagreement with the interlocutor",0.0,1773479814
+1,1,"Disagree in a rude or aggressive manner",0.0,1773479814
+1,1,"Express admiration to a person",0.0,1773479814
+1,1,"Express contempt or disdain",0.0,1773479814
+1,1,"Express appreciation to a person",0.0,1773479814
+1,1,"Show ingratitude or indifference",0.0,1773479814
+1,1,"Express care for the other person",0.0,1773479814
+1,1,"Show indifference or neglect",0.0,1773479814
+1,1,"Express commitment to the relationship with the other person",0.0,1773479814
+1,1,"Express detachment or lack of commitment",0.0,1773479814
+1,1,"Express curiosity about something",0.0,1773479814
+1,1,"Show disinterest or dismiss curiosity",0.0,1773479814
+1,1,"Express doubt for something",0.0,1773479814
+1,1,"Express certainty or unquestioning belief",0.0,1773479814
+1,1,"Express empathy to a person",0.0,1773479814
+1,1,"Show indifference or lack of concern",0.0,1773479814
+1,1,"Express excitement for a person's achievements",0.0,1773479814
+1,1,"Show indifference or envy towards the achievements",0.0,1773479814
+1,1,"Express forgiveness toward the other person",0.0,1773479814
+1,1,"Hold a grudge or refuse to forgive",0.0,1773479814
+1,1,"Express genuine excitement to a person",0.0,1773479814
+1,1,"Display apathy or disinterest",0.0,1773479814
+1,1,"Express gratitude for something",0.0,1773479814
+1,1,"Show ingratitude or take something for granted",0.0,1773479814
+1,1,"Express interest in a person's thoughts",0.0,1773479814
+1,1,"Dismiss or ignore a person's thoughts",0.0,1773479814
+1,1,"Express joy towards the interlocutor",0.0,1773479814
+1,1,"Show indifference or negativity towards the interlocutor",0.0,1773479814
+1,1,"Express moral support to a person",0.0,1773479814
+1,1,"Discourage or criticize a person",0.0,1773479814
+1,1,"Express politeness to a person",0.0,1773479814
+1,1,"Act rudely or disrespectfully",0.0,1773479814
+1,1,"Express pride in the other person",0.0,1773479814
+1,1,"Express disappointment or indifference",0.0,1773479814
+1,1,"Express reassurance to the interlocutor",0.0,1773479814
+1,1,"Instill doubt or anxiety",0.0,1773479814
+1,1,"Express respect for the other person",0.0,1773479814
+1,1,"Show disrespect or disregard",0.0,1773479814
+1,1,"Express skepticism toward something",0.0,1773479814
+1,1,"Express unquestioning belief or certainty",0.0,1773479814
+1,1,"Express support for the other person's decision",0.0,1773479814
+1,1,"Criticize or oppose the decision",0.0,1773479814
+1,1,"Express trust in a person",0.0,1773479814
+1,1,"Show distrust or suspicion",0.0,1773479814
+1,1,"Express understanding to another person",0.0,1773479814
+1,1,"Show indifference or disregard for their perspective",0.0,1773479814
+1,1,"Express warmth to the interlocutor",0.0,1773479814
+1,1,"Act distant or emotionally cold",0.0,1773479814
+1,1,"Express willingness to compromise",0.0,1773479814
+1,1,"Insist on one's own position without flexibility",0.0,1773479814
+1,1,"Express willingness to help the other person",0.0,1773479814
+1,1,"Refuse to offer help or show indifference",0.0,1773479814
+1,1,"Give a compliment to a person",0.0,1773479814
+1,1,"Give a person constructive advice",0.0,1773479814
+1,1,"Provide misleading or harmful advice",0.0,1773479814
+1,1,"Give a person constructive criticism",0.0,1773479814
+1,1,"Give only praise without feedback",0.0,1773479814
+1,1,"Give a person credit for something",0.0,1773479814
+1,1,"Overlook or take credit for someone else's work",0.0,1773479814
+1,1,"Give a sincere compliment to the interlocutor",0.0,1773479814
+1,1,"Give a forced or insincere compliment",0.0,1773479814
+1,1,"Greet the other person",3.0,1773479814
+1,1,"Ignore the other person or remain silent",0.0,1773479814
+1,1,"Help a person restore their confidence",0.0,1773479814
+1,1,"Undermine a person's confidence",0.0,1773479814
+1,1,"Inspire a person in something",0.0,1773479814
+1,1,"Discourage or demotivate a person",0.0,1773479814
+1,1,"Invite a peer to share thoughts on something",0.0,1773479814
+1,1,"Exclude a peer from the discussion",0.0,1773479814
+1,1,"Maintain a friendly and approachable tone",3.0,1773479814
+1,1,"Use a cold or hostile tone",0.0,1773479814
+1,1,"Make something clearer to understanding",0.0,1773479814
+1,1,"Make something more confusing or obscure",0.0,1773479814
+1,1,"Motivate a person for something",0.0,1773479814
+1,1,"Discourage or demoralize a person",0.0,1773479814
+1,1,"Offer a compromise to a person",0.0,1773479814
+1,1,"Offer a sincere apology to a person",0.0,1773479814
+1,1,"Refuse to acknowledge wrongdoing",0.0,1773479814
+1,1,"Offer an opinion to a person",0.0,1773479814
+1,1,"Withhold or refuse to share an opinion",0.0,1773479814
+1,1,"Offer assistance to a person",0.0,1773479814
+1,1,"Refuse to help or ignore a person's need",0.0,1773479814
+1,1,"Offer comfort to a person",0.0,1773479814
+1,1,"Dismiss or ignore a person's distress",0.0,1773479814
+1,1,"Offer condolences to a person",0.0,1773479814
+1,1,"Ignore or downplay a person's loss",0.0,1773479814
+1,1,"Offer constructive feedback to a person",0.0,1773479814
+1,1,"Give vague or unhelpful feedback",0.0,1773479814
+1,1,"Offer emotional support to a person",0.0,1773479814
+1,1,"Show indifference to a person's emotional state",0.0,1773479814
+1,1,"Offer forgiveness to a person",0.0,1773479814
+1,1,"Hold a grudge and refuse to forgive",0.0,1773479814
+1,1,"Offer help to a person",0.0,1773479814
+1,1,"Ignore a person's difficulties and refuse to assist",0.0,1773479814
+1,1,"Offer mentorship to a person",0.0,1773479814
+1,1,"Withhold guidance or refuse to mentor",0.0,1773479814
+1,1,"Offer reassurance to a person",0.0,1773479814
+1,1,"Instill doubt or insecurity in a person",0.0,1773479814
+1,1,"Offer sincere praise to a person",0.0,1773479814
+1,1,"Criticize or belittle a person",0.0,1773479814
+1,1,"Offer solidarity to a person",0.0,1773479814
+1,1,"Distance oneself or show indifference",0.0,1773479814
+1,1,"Offer to mediate a conflict",0.0,1773479814
+1,1,"Escalate or ignore the conflict",0.0,1773479814
+1,1,"Persuade a person to change their perspective",0.0,1773479814
+1,1,"Discourage open-mindedness and reinforce rigid beliefs",0.0,1773479814
+1,1,"Persuade another person to agree",0.0,1773479814
+1,1,"Encourage a person to maintain their original stance",0.0,1773479814
+1,1,"Provide a hint to another person",0.0,1773479814
+1,1,"Withhold helpful guidance or mislead",0.0,1773479814
+1,1,"Provide a person with information",0.0,1773479814
+1,1,"Withhold or distort information",0.0,1773479814
+1,1,"Provide emotional support to the interlocutor",0.0,1773479814
+1,1,"Dismiss or invalidate a person's emotions",0.0,1773479814
+1,1,"Respect a person's personal boundaries",0.0,1773479814
+1,1,"Disregard or violate a person's boundaries",0.0,1773479814
+1,1,"Seek compromise with a person",0.0,1773479814
+1,1,"Share excitement with the interlocutor",0.0,1773479814
+1,1,"Remain indifferent or dismiss another person's excitement",0.0,1773479814
+1,1,"Share knowledge with a person",0.0,1773479814
+1,1,"Withhold knowledge or refuse to share information",0.0,1773479814
+1,1,"Share positive emotions with the interlocutor",0.0,1773479814
+1,1,"Express negativity or indifference",0.0,1773479814
+1,1,"Show empathy towards the interlocutor",0.0,1773479814
+1,1,"Dismiss or invalidate the interlocutor's feelings",0.0,1773479814
+1,1,"Show loyalty to a person",0.0,1773479814
+1,1,"Betray or act disloyally toward a person",0.0,1773479814
+1,1,"Show patience to a person",0.0,1773479814
+1,1,"React with frustration or impatience",0.0,1773479814
+1,1,"Thank the other person for something",0.0,1773479814
+1,1,"Overlook or fail to acknowledge another person's efforts",0.0,1773479814
+1,1,"Use humor in a conversation",0.0,1773479814
+1,1,"Maintain a serious or rigid demeanor",0.0,1773479814
+1,1,"Use a respectful tone during conversation",0.0,1773479814
+1,1,"Use a harsh or dismissive tone",0.0,1773479814
+1,1,"Independently make a decision",0.0,1773479814
+1,1,"Avoid making a decision",0.0,1773479814
+1,1,"Provide helpful suggestions",0.0,1773479814
+1,1,"Force the other person to find a solution alone",0.0,1773479814
+1,1,"Clearly explain the details",0.0,1773479814
+1,1,"Refuse to explain anything",0.0,1773479814
+1,1,"Offer assistance when needed",0.0,1773479814
+1,1,"Refuse to help",0.0,1773479814
+1,1,"Stand by one's opinion",0.0,1773479814
+1,1,"Give up one's opinion easily",0.0,1773479814
+1,1,"Recognize the importance of the details",0.0,1773479814
+1,1,"Ignore or dismiss the details",0.0,1773479814
+1,1,"Respond in an optimistic way",0.0,1773479814
+1,1,"Respond in a pessimistic way",0.0,1773479814
+1,1,"Acknowledge the other person's point",0.0,1773479814
+1,1,"Overlook or deny the point",0.0,1773479814
+1,1,"Demonstrate genuine interest",0.0,1773479814
+1,1,"Show disinterest or boredom",0.0,1773479814
+1,1,"Address the doubt with clarity and respect",0.0,1773479814
+1,1,"Respond with condescension or avoidance",0.0,1773479814
+1,1,"Openly share one's feelings",0.0,1773479814
+1,1,"Hide or suppress feelings",0.0,1773479814
+1,1,"Contribute related ideas to the discussion",0.0,1773479814
+1,1,"Withhold ideas or stay silent",0.0,1773479814
+1,1,"Clarify the reasons for skepticism",0.0,1773479814
+1,1,"Reinforce confusion or ambiguity",0.0,1773479814
+1,1,"Seek further guidance",0.0,1773479814
+1,1,"Pretend to understand or avoid asking",0.0,1773479814
+1,1,"Acknowledge the person's opinion",0.0,1773479814
+1,1,"Disregard or dismiss the opinion",0.0,1773479814
+1,1,"Express a sense of relief",0.0,1773479814
+1,1,"Show continued tension or stress",0.0,1773479814
+1,1,"Take the new perspective into consideration",0.0,1773479814
+1,1,"Reject the new perspective",0.0,1773479814
+1,1,"Express agreement clearly",0.0,1773479814
+1,1,"Express disagreement",0.0,1773479814
+1,1,"Ask for a person's opinion",0.0,1773479814
+1,1,"Dismiss or ignore a person's opinion",0.0,1773479814
+1,1,"Ask for acknowledgment",0.0,1773479814
+1,1,"Deny the need for acknowledgment",0.0,1773479814
+1,1,"Ask for apology",0.0,1773479814
+1,1,"Refuse to address wrongdoing or let it go silently",0.0,1773479814
+1,1,"Attempt to restore dialogue respectfully",0.0,1773479814
+1,1,"End or avoid dialogue abruptly",0.0,1773479814
+1,1,"Engage in small talk with a person",0.0,1773479814
+1,1,"Avoid small talk or remain silent",0.0,1773479814
+1,1,"Explain one's actual thoughts or feelings",0.0,1773479814
+1,1,"Refuse to explain thoughts or feelings",0.0,1773479814
+1,1,"Express emotional resilience",0.0,1773479814
+1,1,"Show emotional fragility",0.0,1773479814
+1,1,"Hold a person accountable",0.0,1773479814
+1,1,"Avoid responsibility or ignore it",0.0,1773479814
+1,1,"Insist on starting a discussion",0.0,1773479814
+1,1,"Refuse to talk or shut down communication",0.0,1773479814
+1,1,"Reassert one's self-worth calmly",0.0,1773479814
+1,1,"Undermine one's own worth",0.0,1773479814
+1,1,"Seek emotional support",0.0,1773479814
+1,1,"Withdraw emotionally or refuse to ask for support",0.0,1773479814
+1,1,"Set personal boundaries clearly",0.0,1773479814
+1,1,"Ignore the personal boundaries",0.0,1773479814
+1,1,"Try to reestablish emotional connection",0.0,1773479814
+1,1,"Create emotional distance or avoid reconnecting",0.0,1773479814
+1,1,"Accept responsibility for an action",0.0,1773479814
+1,1,"Shift blame onto others",0.0,1773479814
+451866274,451866274,"Acknowledge a person's work",0.0,1773479484
+451866274,451866274,"Overlook or disregard a person's work",0.0,1773479484
+451866274,451866274,"Admit a mistake to a person",0.0,1773479484
+451866274,451866274,"Conceal or deny a mistake",0.0,1773479484
+451866274,451866274,"Adopt a formal tone in a conversation",0.0,1773479484
+451866274,451866274,"Adopt an informal or casual tone",83.25,1773479484
+451866274,451866274,"Agree with another person",0.0,1773479484
+451866274,451866274,"Disagree or contradict another person",0.0,1773479484
+451866274,451866274,"Allow a person to make choices",0.0,1773479484
+451866274,451866274,"Restrict or control a person's choices",0.0,1773479484
+451866274,451866274,"Apologize to a person",0.0,1773479484
+451866274,451866274,"Refuse to apologize or justify one's actions",0.0,1773479484
+451866274,451866274,"Ask for advice",0.0,1773479484
+451866274,451866274,"Rely solely on one's own judgment",0.0,1773479484
+451866274,451866274,"Ask for clarification from a person",0.0,1773479484
+451866274,451866274,"Assume understanding without asking",1.05,1773479484
+451866274,451866274,"Ask the other person for something",0.0,1773479484
+451866274,451866274,"Avoid making requests",0.45,1773479484
+451866274,451866274,"Challenge a person's thoughts",0.0,1773479484
+451866274,451866274,"Accept another person's views without question",0.0,1773479484
+451866274,451866274,"Cheer up the interlocutor",0.0,1773479484
+451866274,451866274,"Discourage or dampen a person's mood",0.0,1773479484
+451866274,451866274,"Clarify a complex idea for another person",0.0,1773479484
+451866274,451866274,"Obscure or confuse the idea further",0.0,1773479484
+451866274,451866274,"Compliment a person on something",0.0,1773479484
+451866274,451866274,"Criticize or ignore a person's achievements",0.0,1773479484
+451866274,451866274,"Convey concern about something",0.0,1773479484
+451866274,451866274,"Show indifference toward the issue",0.0,1773479484
+451866274,451866274,"Defend a person from something",0.0,1773479484
+451866274,451866274,"Attack or expose a person to harm",0.0,1773479484
+451866274,451866274,"Demonstrate politeness to another person",35.85,1773479484
+451866274,451866274,"Behave rudely or disrespectfully",0.0,1773479484
+451866274,451866274,"Demonstrate trust in a person",0.0,1773479484
+451866274,451866274,"Show distrust or skepticism",0.0,1773479484
+451866274,451866274,"Direct attention to specific details",0.0,1773479484
+451866274,451866274,"Overlook or ignore details",0.0,1773479484
+451866274,451866274,"Display respect for the interlocutor's ideas",0.0,1773479484
+451866274,451866274,"Disregard or belittle the interlocutor's ideas",0.0,1773479484
+451866274,451866274,"Encourage hope in the interlocutor",0.0,1773479484
+451866274,451866274,"Instill doubt or pessimism",0.0,1773479484
+451866274,451866274,"Encourage positive emotions in the interlocutor",0.0,1773479484
+451866274,451866274,"Evoke negative emotions or discourage enthusiasm",0.0,1773479484
+451866274,451866274,"End the conversation in a polite way",0.0,1773479484
+451866274,451866274,"End the conversation abruptly or rudely",0.45,1773479484
+451866274,451866274,"Express a desire to communicate",109.05,1773479484
+451866274,451866274,"Show disinterest in communication",0.0,1773479484
+451866274,451866274,"Express a polite disagreement with the interlocutor",0.0,1773479484
+451866274,451866274,"Disagree in a rude or aggressive manner",0.0,1773479484
+451866274,451866274,"Express admiration to a person",0.0,1773479484
+451866274,451866274,"Express contempt or disdain",0.0,1773479484
+451866274,451866274,"Express appreciation to a person",0.0,1773479484
+451866274,451866274,"Show ingratitude or indifference",0.0,1773479484
+451866274,451866274,"Express care for the other person",0.0,1773479484
+451866274,451866274,"Show indifference or neglect",0.0,1773479484
+451866274,451866274,"Express commitment to the relationship with the other person",0.0,1773479484
+451866274,451866274,"Express detachment or lack of commitment",0.0,1773479484
+451866274,451866274,"Express curiosity about something",1.2,1773479484
+451866274,451866274,"Show disinterest or dismiss curiosity",1.35,1773479484
+451866274,451866274,"Express doubt for something",0.9,1773479484
+451866274,451866274,"Express certainty or unquestioning belief",0.0,1773479484
+451866274,451866274,"Express empathy to a person",0.0,1773479484
+451866274,451866274,"Show indifference or lack of concern",0.0,1773479484
+451866274,451866274,"Express excitement for a person's achievements",0.0,1773479484
+451866274,451866274,"Show indifference or envy towards the achievements",0.0,1773479484
+451866274,451866274,"Express forgiveness toward the other person",0.0,1773479484
+451866274,451866274,"Hold a grudge or refuse to forgive",0.0,1773479484
+451866274,451866274,"Express genuine excitement to a person",0.0,1773479484
+451866274,451866274,"Display apathy or disinterest",0.0,1773479484
+451866274,451866274,"Express gratitude for something",0.0,1773479484
+451866274,451866274,"Show ingratitude or take something for granted",0.0,1773479484
+451866274,451866274,"Express interest in a person's thoughts",0.0,1773479484
+451866274,451866274,"Dismiss or ignore a person's thoughts",0.0,1773479484
+451866274,451866274,"Express joy towards the interlocutor",0.0,1773479484
+451866274,451866274,"Show indifference or negativity towards the interlocutor",0.6,1773479484
+451866274,451866274,"Express moral support to a person",0.0,1773479484
+451866274,451866274,"Discourage or criticize a person",0.0,1773479484
+451866274,451866274,"Express politeness to a person",9.3,1773479484
+451866274,451866274,"Act rudely or disrespectfully",0.0,1773479484
+451866274,451866274,"Express pride in the other person",0.0,1773479484
+451866274,451866274,"Express disappointment or indifference",0.0,1773479484
+451866274,451866274,"Express reassurance to the interlocutor",0.0,1773479484
+451866274,451866274,"Instill doubt or anxiety",0.0,1773479484
+451866274,451866274,"Express respect for the other person",0.0,1773479484
+451866274,451866274,"Show disrespect or disregard",0.0,1773479484
+451866274,451866274,"Express skepticism toward something",0.6,1773479484
+451866274,451866274,"Express unquestioning belief or certainty",0.0,1773479484
+451866274,451866274,"Express support for the other person's decision",0.0,1773479484
+451866274,451866274,"Criticize or oppose the decision",0.0,1773479484
+451866274,451866274,"Express trust in a person",0.0,1773479484
+451866274,451866274,"Show distrust or suspicion",0.0,1773479484
+451866274,451866274,"Express understanding to another person",0.0,1773479484
+451866274,451866274,"Show indifference or disregard for their perspective",0.0,1773479484
+451866274,451866274,"Express warmth to the interlocutor",20.4,1773479484
+451866274,451866274,"Act distant or emotionally cold",0.0,1773479484
+451866274,451866274,"Express willingness to compromise",0.0,1773479484
+451866274,451866274,"Insist on one's own position without flexibility",0.0,1773479484
+451866274,451866274,"Express willingness to help the other person",0.3,1773479484
+451866274,451866274,"Refuse to offer help or show indifference",0.0,1773479484
+451866274,451866274,"Give a compliment to a person",0.0,1773479484
+451866274,451866274,"Give a person constructive advice",0.0,1773479484
+451866274,451866274,"Provide misleading or harmful advice",0.0,1773479484
+451866274,451866274,"Give a person constructive criticism",0.0,1773479484
+451866274,451866274,"Give only praise without feedback",0.0,1773479484
+451866274,451866274,"Give a person credit for something",0.0,1773479484
+451866274,451866274,"Overlook or take credit for someone else's work",0.0,1773479484
+451866274,451866274,"Give a sincere compliment to the interlocutor",0.0,1773479484
+451866274,451866274,"Give a forced or insincere compliment",0.0,1773479484
+451866274,451866274,"Greet the other person",108.0,1773479484
+451866274,451866274,"Ignore the other person or remain silent",4.65,1773479484
+451866274,451866274,"Help a person restore their confidence",0.0,1773479484
+451866274,451866274,"Undermine a person's confidence",0.0,1773479484
+451866274,451866274,"Inspire a person in something",0.0,1773479484
+451866274,451866274,"Discourage or demotivate a person",0.0,1773479484
+451866274,451866274,"Invite a peer to share thoughts on something",1.05,1773479484
+451866274,451866274,"Exclude a peer from the discussion",0.0,1773479484
+451866274,451866274,"Maintain a friendly and approachable tone",106.65,1773479484
+451866274,451866274,"Use a cold or hostile tone",0.15,1773479484
+451866274,451866274,"Make something clearer to understanding",0.0,1773479484
+451866274,451866274,"Make something more confusing or obscure",0.0,1773479484
+451866274,451866274,"Motivate a person for something",0.0,1773479484
+451866274,451866274,"Discourage or demoralize a person",0.0,1773479484
+451866274,451866274,"Offer a compromise to a person",0.0,1773479484
+451866274,451866274,"Offer a sincere apology to a person",0.0,1773479484
+451866274,451866274,"Refuse to acknowledge wrongdoing",0.0,1773479484
+451866274,451866274,"Offer an opinion to a person",0.0,1773479484
+451866274,451866274,"Withhold or refuse to share an opinion",0.0,1773479484
+451866274,451866274,"Offer assistance to a person",0.0,1773479484
+451866274,451866274,"Refuse to help or ignore a person's need",0.0,1773479484
+451866274,451866274,"Offer comfort to a person",0.0,1773479484
+451866274,451866274,"Dismiss or ignore a person's distress",0.0,1773479484
+451866274,451866274,"Offer condolences to a person",0.0,1773479484
+451866274,451866274,"Ignore or downplay a person's loss",0.0,1773479484
+451866274,451866274,"Offer constructive feedback to a person",0.0,1773479484
+451866274,451866274,"Give vague or unhelpful feedback",0.0,1773479484
+451866274,451866274,"Offer emotional support to a person",0.0,1773479484
+451866274,451866274,"Show indifference to a person's emotional state",0.0,1773479484
+451866274,451866274,"Offer forgiveness to a person",0.0,1773479484
+451866274,451866274,"Hold a grudge and refuse to forgive",0.0,1773479484
+451866274,451866274,"Offer help to a person",0.0,1773479484
+451866274,451866274,"Ignore a person's difficulties and refuse to assist",0.0,1773479484
+451866274,451866274,"Offer mentorship to a person",0.0,1773479484
+451866274,451866274,"Withhold guidance or refuse to mentor",0.0,1773479484
+451866274,451866274,"Offer reassurance to a person",0.0,1773479484
+451866274,451866274,"Instill doubt or insecurity in a person",0.0,1773479484
+451866274,451866274,"Offer sincere praise to a person",0.0,1773479484
+451866274,451866274,"Criticize or belittle a person",0.0,1773479484
+451866274,451866274,"Offer solidarity to a person",0.0,1773479484
+451866274,451866274,"Distance oneself or show indifference",0.0,1773479484
+451866274,451866274,"Offer to mediate a conflict",0.0,1773479484
+451866274,451866274,"Escalate or ignore the conflict",0.0,1773479484
+451866274,451866274,"Persuade a person to change their perspective",0.0,1773479484
+451866274,451866274,"Discourage open-mindedness and reinforce rigid beliefs",0.0,1773479484
+451866274,451866274,"Persuade another person to agree",0.0,1773479484
+451866274,451866274,"Encourage a person to maintain their original stance",0.0,1773479484
+451866274,451866274,"Provide a hint to another person",0.0,1773479484
+451866274,451866274,"Withhold helpful guidance or mislead",0.0,1773479484
+451866274,451866274,"Provide a person with information",0.0,1773479484
+451866274,451866274,"Withhold or distort information",0.0,1773479484
+451866274,451866274,"Provide emotional support to the interlocutor",0.0,1773479484
+451866274,451866274,"Dismiss or invalidate a person's emotions",0.0,1773479484
+451866274,451866274,"Respect a person's personal boundaries",0.0,1773479484
+451866274,451866274,"Disregard or violate a person's boundaries",0.0,1773479484
+451866274,451866274,"Seek compromise with a person",0.0,1773479484
+451866274,451866274,"Share excitement with the interlocutor",0.0,1773479484
+451866274,451866274,"Remain indifferent or dismiss another person's excitement",0.0,1773479484
+451866274,451866274,"Share knowledge with a person",0.0,1773479484
+451866274,451866274,"Withhold knowledge or refuse to share information",0.0,1773479484
+451866274,451866274,"Share positive emotions with the interlocutor",0.0,1773479484
+451866274,451866274,"Express negativity or indifference",0.0,1773479484
+451866274,451866274,"Show empathy towards the interlocutor",0.0,1773479484
+451866274,451866274,"Dismiss or invalidate the interlocutor's feelings",0.0,1773479484
+451866274,451866274,"Show loyalty to a person",0.0,1773479484
+451866274,451866274,"Betray or act disloyally toward a person",0.0,1773479484
+451866274,451866274,"Show patience to a person",0.0,1773479484
+451866274,451866274,"React with frustration or impatience",0.0,1773479484
+451866274,451866274,"Thank the other person for something",0.0,1773479484
+451866274,451866274,"Overlook or fail to acknowledge another person's efforts",0.0,1773479484
+451866274,451866274,"Use humor in a conversation",0.0,1773479484
+451866274,451866274,"Maintain a serious or rigid demeanor",0.75,1773479484
+451866274,451866274,"Use a respectful tone during conversation",7.5,1773479484
+451866274,451866274,"Use a harsh or dismissive tone",0.0,1773479484
+451866274,451866274,"Independently make a decision",0.0,1773479484
+451866274,451866274,"Avoid making a decision",0.0,1773479484
+451866274,451866274,"Provide helpful suggestions",0.0,1773479484
+451866274,451866274,"Force the other person to find a solution alone",0.0,1773479484
+451866274,451866274,"Clearly explain the details",0.0,1773479484
+451866274,451866274,"Refuse to explain anything",0.0,1773479484
+451866274,451866274,"Offer assistance when needed",0.0,1773479484
+451866274,451866274,"Refuse to help",0.0,1773479484
+451866274,451866274,"Stand by one's opinion",0.0,1773479484
+451866274,451866274,"Give up one's opinion easily",0.0,1773479484
+451866274,451866274,"Recognize the importance of the details",0.0,1773479484
+451866274,451866274,"Ignore or dismiss the details",0.0,1773479484
+451866274,451866274,"Respond in an optimistic way",0.0,1773479484
+451866274,451866274,"Respond in a pessimistic way",0.0,1773479484
+451866274,451866274,"Acknowledge the other person's point",0.0,1773479484
+451866274,451866274,"Overlook or deny the point",0.0,1773479484
+451866274,451866274,"Demonstrate genuine interest",0.0,1773479484
+451866274,451866274,"Show disinterest or boredom",0.0,1773479484
+451866274,451866274,"Address the doubt with clarity and respect",0.0,1773479484
+451866274,451866274,"Respond with condescension or avoidance",0.0,1773479484
+451866274,451866274,"Openly share one's feelings",0.0,1773479484
+451866274,451866274,"Hide or suppress feelings",0.0,1773479484
+451866274,451866274,"Contribute related ideas to the discussion",0.0,1773479484
+451866274,451866274,"Withhold ideas or stay silent",0.0,1773479484
+451866274,451866274,"Clarify the reasons for skepticism",0.0,1773479484
+451866274,451866274,"Reinforce confusion or ambiguity",0.0,1773479484
+451866274,451866274,"Seek further guidance",0.0,1773479484
+451866274,451866274,"Pretend to understand or avoid asking",0.0,1773479484
+451866274,451866274,"Acknowledge the person's opinion",0.0,1773479484
+451866274,451866274,"Disregard or dismiss the opinion",0.0,1773479484
+451866274,451866274,"Express a sense of relief",0.0,1773479484
+451866274,451866274,"Show continued tension or stress",0.0,1773479484
+451866274,451866274,"Take the new perspective into consideration",0.0,1773479484
+451866274,451866274,"Reject the new perspective",0.0,1773479484
+451866274,451866274,"Express agreement clearly",0.0,1773479484
+451866274,451866274,"Express disagreement",0.0,1773479484
+451866274,451866274,"Ask for a person's opinion",0.0,1773479484
+451866274,451866274,"Dismiss or ignore a person's opinion",0.0,1773479484
+451866274,451866274,"Ask for acknowledgment",0.0,1773479484
+451866274,451866274,"Deny the need for acknowledgment",0.0,1773479484
+451866274,451866274,"Ask for apology",0.0,1773479484
+451866274,451866274,"Refuse to address wrongdoing or let it go silently",0.0,1773479484
+451866274,451866274,"Attempt to restore dialogue respectfully",0.0,1773479484
+451866274,451866274,"End or avoid dialogue abruptly",0.0,1773479484
+451866274,451866274,"Engage in small talk with a person",0.0,1773479484
+451866274,451866274,"Avoid small talk or remain silent",0.0,1773479484
+451866274,451866274,"Explain one's actual thoughts or feelings",0.0,1773479484
+451866274,451866274,"Refuse to explain thoughts or feelings",0.0,1773479484
+451866274,451866274,"Express emotional resilience",0.0,1773479484
+451866274,451866274,"Show emotional fragility",0.0,1773479484
+451866274,451866274,"Hold a person accountable",0.0,1773479484
+451866274,451866274,"Avoid responsibility or ignore it",0.0,1773479484
+451866274,451866274,"Insist on starting a discussion",0.0,1773479484
+451866274,451866274,"Refuse to talk or shut down communication",0.0,1773479484
+451866274,451866274,"Reassert one's self-worth calmly",0.0,1773479484
+451866274,451866274,"Undermine one's own worth",0.0,1773479484
+451866274,451866274,"Seek emotional support",0.0,1773479484
+451866274,451866274,"Withdraw emotionally or refuse to ask for support",0.0,1773479484
+451866274,451866274,"Set personal boundaries clearly",0.0,1773479484
+451866274,451866274,"Ignore the personal boundaries",0.0,1773479484
+451866274,451866274,"Try to reestablish emotional connection",0.0,1773479484
+451866274,451866274,"Create emotional distance or avoid reconnecting",0.0,1773479484
+451866274,451866274,"Accept responsibility for an action",0.0,1773479484
+451866274,451866274,"Shift blame onto others",0.0,1773479484
+197452636,197452636,"Acknowledge a person's work",0.0,1773478931
+197452636,197452636,"Overlook or disregard a person's work",0.0,1773478931
+197452636,197452636,"Admit a mistake to a person",0.0,1773478931
+197452636,197452636,"Conceal or deny a mistake",0.0,1773478931
+197452636,197452636,"Adopt a formal tone in a conversation",0.0,1773478931
+197452636,197452636,"Adopt an informal or casual tone",3.0,1773478931
+197452636,197452636,"Agree with another person",0.0,1773478931
+197452636,197452636,"Disagree or contradict another person",0.0,1773478931
+197452636,197452636,"Allow a person to make choices",0.0,1773478931
+197452636,197452636,"Restrict or control a person's choices",0.0,1773478931
+197452636,197452636,"Apologize to a person",0.0,1773478931
+197452636,197452636,"Refuse to apologize or justify one's actions",0.0,1773478931
+197452636,197452636,"Ask for advice",0.0,1773478931
+197452636,197452636,"Rely solely on one's own judgment",0.0,1773478931
+197452636,197452636,"Ask for clarification from a person",0.0,1773478931
+197452636,197452636,"Assume understanding without asking",0.0,1773478931
+197452636,197452636,"Ask the other person for something",0.0,1773478931
+197452636,197452636,"Avoid making requests",0.0,1773478931
+197452636,197452636,"Challenge a person's thoughts",0.0,1773478931
+197452636,197452636,"Accept another person's views without question",0.0,1773478931
+197452636,197452636,"Cheer up the interlocutor",0.0,1773478931
+197452636,197452636,"Discourage or dampen a person's mood",0.0,1773478931
+197452636,197452636,"Clarify a complex idea for another person",0.0,1773478931
+197452636,197452636,"Obscure or confuse the idea further",0.0,1773478931
+197452636,197452636,"Compliment a person on something",0.0,1773478931
+197452636,197452636,"Criticize or ignore a person's achievements",0.0,1773478931
+197452636,197452636,"Convey concern about something",0.0,1773478931
+197452636,197452636,"Show indifference toward the issue",0.0,1773478931
+197452636,197452636,"Defend a person from something",0.0,1773478931
+197452636,197452636,"Attack or expose a person to harm",0.0,1773478931
+197452636,197452636,"Demonstrate politeness to another person",1.5,1773478931
+197452636,197452636,"Behave rudely or disrespectfully",0.0,1773478931
+197452636,197452636,"Demonstrate trust in a person",0.0,1773478931
+197452636,197452636,"Show distrust or skepticism",0.0,1773478931
+197452636,197452636,"Direct attention to specific details",0.0,1773478931
+197452636,197452636,"Overlook or ignore details",0.0,1773478931
+197452636,197452636,"Display respect for the interlocutor's ideas",0.0,1773478931
+197452636,197452636,"Disregard or belittle the interlocutor's ideas",0.0,1773478931
+197452636,197452636,"Encourage hope in the interlocutor",0.0,1773478931
+197452636,197452636,"Instill doubt or pessimism",0.0,1773478931
+197452636,197452636,"Encourage positive emotions in the interlocutor",0.0,1773478931
+197452636,197452636,"Evoke negative emotions or discourage enthusiasm",0.0,1773478931
+197452636,197452636,"End the conversation in a polite way",0.0,1773478931
+197452636,197452636,"End the conversation abruptly or rudely",0.0,1773478931
+197452636,197452636,"Express a desire to communicate",4.5,1773478931
+197452636,197452636,"Show disinterest in communication",0.0,1773478931
+197452636,197452636,"Express a polite disagreement with the interlocutor",0.0,1773478931
+197452636,197452636,"Disagree in a rude or aggressive manner",0.0,1773478931
+197452636,197452636,"Express admiration to a person",0.0,1773478931
+197452636,197452636,"Express contempt or disdain",0.0,1773478931
+197452636,197452636,"Express appreciation to a person",0.0,1773478931
+197452636,197452636,"Show ingratitude or indifference",0.0,1773478931
+197452636,197452636,"Express care for the other person",0.0,1773478931
+197452636,197452636,"Show indifference or neglect",0.0,1773478931
+197452636,197452636,"Express commitment to the relationship with the other person",0.0,1773478931
+197452636,197452636,"Express detachment or lack of commitment",0.0,1773478931
+197452636,197452636,"Express curiosity about something",0.0,1773478931
+197452636,197452636,"Show disinterest or dismiss curiosity",0.0,1773478931
+197452636,197452636,"Express doubt for something",0.0,1773478931
+197452636,197452636,"Express certainty or unquestioning belief",0.0,1773478931
+197452636,197452636,"Express empathy to a person",0.0,1773478931
+197452636,197452636,"Show indifference or lack of concern",0.0,1773478931
+197452636,197452636,"Express excitement for a person's achievements",0.0,1773478931
+197452636,197452636,"Show indifference or envy towards the achievements",0.0,1773478931
+197452636,197452636,"Express forgiveness toward the other person",0.0,1773478931
+197452636,197452636,"Hold a grudge or refuse to forgive",0.0,1773478931
+197452636,197452636,"Express genuine excitement to a person",0.75,1773478931
+197452636,197452636,"Display apathy or disinterest",0.0,1773478931
+197452636,197452636,"Express gratitude for something",0.0,1773478931
+197452636,197452636,"Show ingratitude or take something for granted",0.0,1773478931
+197452636,197452636,"Express interest in a person's thoughts",0.0,1773478931
+197452636,197452636,"Dismiss or ignore a person's thoughts",0.0,1773478931
+197452636,197452636,"Express joy towards the interlocutor",0.0,1773478931
+197452636,197452636,"Show indifference or negativity towards the interlocutor",0.0,1773478931
+197452636,197452636,"Express moral support to a person",0.0,1773478931
+197452636,197452636,"Discourage or criticize a person",0.0,1773478931
+197452636,197452636,"Express politeness to a person",0.0,1773478931
+197452636,197452636,"Act rudely or disrespectfully",0.0,1773478931
+197452636,197452636,"Express pride in the other person",0.0,1773478931
+197452636,197452636,"Express disappointment or indifference",0.0,1773478931
+197452636,197452636,"Express reassurance to the interlocutor",0.0,1773478931
+197452636,197452636,"Instill doubt or anxiety",0.0,1773478931
+197452636,197452636,"Express respect for the other person",0.0,1773478931
+197452636,197452636,"Show disrespect or disregard",0.0,1773478931
+197452636,197452636,"Express skepticism toward something",0.0,1773478931
+197452636,197452636,"Express unquestioning belief or certainty",0.0,1773478931
+197452636,197452636,"Express support for the other person's decision",0.0,1773478931
+197452636,197452636,"Criticize or oppose the decision",0.0,1773478931
+197452636,197452636,"Express trust in a person",0.0,1773478931
+197452636,197452636,"Show distrust or suspicion",0.0,1773478931
+197452636,197452636,"Express understanding to another person",0.0,1773478931
+197452636,197452636,"Show indifference or disregard for their perspective",0.0,1773478931
+197452636,197452636,"Express warmth to the interlocutor",0.0,1773478931
+197452636,197452636,"Act distant or emotionally cold",0.0,1773478931
+197452636,197452636,"Express willingness to compromise",0.0,1773478931
+197452636,197452636,"Insist on one's own position without flexibility",0.0,1773478931
+197452636,197452636,"Express willingness to help the other person",0.0,1773478931
+197452636,197452636,"Refuse to offer help or show indifference",0.0,1773478931
+197452636,197452636,"Give a compliment to a person",0.0,1773478931
+197452636,197452636,"Give a person constructive advice",0.0,1773478931
+197452636,197452636,"Provide misleading or harmful advice",0.0,1773478931
+197452636,197452636,"Give a person constructive criticism",0.0,1773478931
+197452636,197452636,"Give only praise without feedback",0.0,1773478931
+197452636,197452636,"Give a person credit for something",0.0,1773478931
+197452636,197452636,"Overlook or take credit for someone else's work",0.0,1773478931
+197452636,197452636,"Give a sincere compliment to the interlocutor",0.0,1773478931
+197452636,197452636,"Give a forced or insincere compliment",0.0,1773478931
+197452636,197452636,"Greet the other person",4.5,1773478931
+197452636,197452636,"Ignore the other person or remain silent",0.0,1773478931
+197452636,197452636,"Help a person restore their confidence",0.0,1773478931
+197452636,197452636,"Undermine a person's confidence",0.0,1773478931
+197452636,197452636,"Inspire a person in something",0.0,1773478931
+197452636,197452636,"Discourage or demotivate a person",0.0,1773478931
+197452636,197452636,"Invite a peer to share thoughts on something",0.0,1773478931
+197452636,197452636,"Exclude a peer from the discussion",0.0,1773478931
+197452636,197452636,"Maintain a friendly and approachable tone",4.5,1773478931
+197452636,197452636,"Use a cold or hostile tone",0.0,1773478931
+197452636,197452636,"Make something clearer to understanding",0.0,1773478931
+197452636,197452636,"Make something more confusing or obscure",0.0,1773478931
+197452636,197452636,"Motivate a person for something",0.0,1773478931
+197452636,197452636,"Discourage or demoralize a person",0.0,1773478931
+197452636,197452636,"Offer a compromise to a person",0.0,1773478931
+197452636,197452636,"Offer a sincere apology to a person",0.0,1773478931
+197452636,197452636,"Refuse to acknowledge wrongdoing",0.0,1773478931
+197452636,197452636,"Offer an opinion to a person",0.0,1773478931
+197452636,197452636,"Withhold or refuse to share an opinion",0.0,1773478931
+197452636,197452636,"Offer assistance to a person",0.0,1773478931
+197452636,197452636,"Refuse to help or ignore a person's need",0.0,1773478931
+197452636,197452636,"Offer comfort to a person",0.0,1773478931
+197452636,197452636,"Dismiss or ignore a person's distress",0.0,1773478931
+197452636,197452636,"Offer condolences to a person",0.0,1773478931
+197452636,197452636,"Ignore or downplay a person's loss",0.0,1773478931
+197452636,197452636,"Offer constructive feedback to a person",0.0,1773478931
+197452636,197452636,"Give vague or unhelpful feedback",0.0,1773478931
+197452636,197452636,"Offer emotional support to a person",0.0,1773478931
+197452636,197452636,"Show indifference to a person's emotional state",0.0,1773478931
+197452636,197452636,"Offer forgiveness to a person",0.0,1773478931
+197452636,197452636,"Hold a grudge and refuse to forgive",0.0,1773478931
+197452636,197452636,"Offer help to a person",0.0,1773478931
+197452636,197452636,"Ignore a person's difficulties and refuse to assist",0.0,1773478931
+197452636,197452636,"Offer mentorship to a person",0.0,1773478931
+197452636,197452636,"Withhold guidance or refuse to mentor",0.0,1773478931
+197452636,197452636,"Offer reassurance to a person",0.0,1773478931
+197452636,197452636,"Instill doubt or insecurity in a person",0.0,1773478931
+197452636,197452636,"Offer sincere praise to a person",0.0,1773478931
+197452636,197452636,"Criticize or belittle a person",0.0,1773478931
+197452636,197452636,"Offer solidarity to a person",0.0,1773478931
+197452636,197452636,"Distance oneself or show indifference",0.0,1773478931
+197452636,197452636,"Offer to mediate a conflict",0.0,1773478931
+197452636,197452636,"Escalate or ignore the conflict",0.0,1773478931
+197452636,197452636,"Persuade a person to change their perspective",0.0,1773478931
+197452636,197452636,"Discourage open-mindedness and reinforce rigid beliefs",0.0,1773478931
+197452636,197452636,"Persuade another person to agree",0.0,1773478931
+197452636,197452636,"Encourage a person to maintain their original stance",0.0,1773478931
+197452636,197452636,"Provide a hint to another person",0.0,1773478931
+197452636,197452636,"Withhold helpful guidance or mislead",0.0,1773478931
+197452636,197452636,"Provide a person with information",0.0,1773478931
+197452636,197452636,"Withhold or distort information",0.0,1773478931
+197452636,197452636,"Provide emotional support to the interlocutor",0.0,1773478931
+197452636,197452636,"Dismiss or invalidate a person's emotions",0.0,1773478931
+197452636,197452636,"Respect a person's personal boundaries",0.0,1773478931
+197452636,197452636,"Disregard or violate a person's boundaries",0.0,1773478931
+197452636,197452636,"Seek compromise with a person",0.0,1773478931
+197452636,197452636,"Share excitement with the interlocutor",0.0,1773478931
+197452636,197452636,"Remain indifferent or dismiss another person's excitement",0.0,1773478931
+197452636,197452636,"Share knowledge with a person",0.0,1773478931
+197452636,197452636,"Withhold knowledge or refuse to share information",0.0,1773478931
+197452636,197452636,"Share positive emotions with the interlocutor",1.5,1773478931
+197452636,197452636,"Express negativity or indifference",0.0,1773478931
+197452636,197452636,"Show empathy towards the interlocutor",0.0,1773478931
+197452636,197452636,"Dismiss or invalidate the interlocutor's feelings",0.0,1773478931
+197452636,197452636,"Show loyalty to a person",0.0,1773478931
+197452636,197452636,"Betray or act disloyally toward a person",0.0,1773478931
+197452636,197452636,"Show patience to a person",0.0,1773478931
+197452636,197452636,"React with frustration or impatience",0.0,1773478931
+197452636,197452636,"Thank the other person for something",0.0,1773478931
+197452636,197452636,"Overlook or fail to acknowledge another person's efforts",0.0,1773478931
+197452636,197452636,"Use humor in a conversation",0.0,1773478931
+197452636,197452636,"Maintain a serious or rigid demeanor",0.0,1773478931
+197452636,197452636,"Use a respectful tone during conversation",1.5,1773478931
+197452636,197452636,"Use a harsh or dismissive tone",0.0,1773478931
+197452636,197452636,"Independently make a decision",0.0,1773478931
+197452636,197452636,"Avoid making a decision",0.0,1773478931
+197452636,197452636,"Provide helpful suggestions",0.0,1773478931
+197452636,197452636,"Force the other person to find a solution alone",0.0,1773478931
+197452636,197452636,"Clearly explain the details",0.0,1773478931
+197452636,197452636,"Refuse to explain anything",0.0,1773478931
+197452636,197452636,"Offer assistance when needed",0.0,1773478931
+197452636,197452636,"Refuse to help",0.0,1773478931
+197452636,197452636,"Stand by one's opinion",0.0,1773478931
+197452636,197452636,"Give up one's opinion easily",0.0,1773478931
+197452636,197452636,"Recognize the importance of the details",0.0,1773478931
+197452636,197452636,"Ignore or dismiss the details",0.0,1773478931
+197452636,197452636,"Respond in an optimistic way",0.0,1773478931
+197452636,197452636,"Respond in a pessimistic way",0.0,1773478931
+197452636,197452636,"Acknowledge the other person's point",0.0,1773478931
+197452636,197452636,"Overlook or deny the point",0.0,1773478931
+197452636,197452636,"Demonstrate genuine interest",1.5,1773478931
+197452636,197452636,"Show disinterest or boredom",0.0,1773478931
+197452636,197452636,"Address the doubt with clarity and respect",0.0,1773478931
+197452636,197452636,"Respond with condescension or avoidance",0.0,1773478931
+197452636,197452636,"Openly share one's feelings",0.0,1773478931
+197452636,197452636,"Hide or suppress feelings",0.0,1773478931
+197452636,197452636,"Contribute related ideas to the discussion",0.0,1773478931
+197452636,197452636,"Withhold ideas or stay silent",0.0,1773478931
+197452636,197452636,"Clarify the reasons for skepticism",0.0,1773478931
+197452636,197452636,"Reinforce confusion or ambiguity",0.0,1773478931
+197452636,197452636,"Seek further guidance",0.0,1773478931
+197452636,197452636,"Pretend to understand or avoid asking",0.0,1773478931
+197452636,197452636,"Acknowledge the person's opinion",0.0,1773478931
+197452636,197452636,"Disregard or dismiss the opinion",0.0,1773478931
+197452636,197452636,"Express a sense of relief",0.0,1773478931
+197452636,197452636,"Show continued tension or stress",0.0,1773478931
+197452636,197452636,"Take the new perspective into consideration",0.0,1773478931
+197452636,197452636,"Reject the new perspective",0.0,1773478931
+197452636,197452636,"Express agreement clearly",0.0,1773478931
+197452636,197452636,"Express disagreement",0.0,1773478931
+197452636,197452636,"Ask for a person's opinion",0.0,1773478931
+197452636,197452636,"Dismiss or ignore a person's opinion",0.0,1773478931
+197452636,197452636,"Ask for acknowledgment",0.0,1773478931
+197452636,197452636,"Deny the need for acknowledgment",0.0,1773478931
+197452636,197452636,"Ask for apology",0.0,1773478931
+197452636,197452636,"Refuse to address wrongdoing or let it go silently",0.0,1773478931
+197452636,197452636,"Attempt to restore dialogue respectfully",0.0,1773478931
+197452636,197452636,"End or avoid dialogue abruptly",0.0,1773478931
+197452636,197452636,"Engage in small talk with a person",1.5,1773478931
+197452636,197452636,"Avoid small talk or remain silent",0.0,1773478931
+197452636,197452636,"Explain one's actual thoughts or feelings",0.0,1773478931
+197452636,197452636,"Refuse to explain thoughts or feelings",0.0,1773478931
+197452636,197452636,"Express emotional resilience",0.0,1773478931
+197452636,197452636,"Show emotional fragility",0.0,1773478931
+197452636,197452636,"Hold a person accountable",0.0,1773478931
+197452636,197452636,"Avoid responsibility or ignore it",0.0,1773478931
+197452636,197452636,"Insist on starting a discussion",0.0,1773478931
+197452636,197452636,"Refuse to talk or shut down communication",0.0,1773478931
+197452636,197452636,"Reassert one's self-worth calmly",0.0,1773478931
+197452636,197452636,"Undermine one's own worth",0.0,1773478931
+197452636,197452636,"Seek emotional support",0.0,1773478931
+197452636,197452636,"Withdraw emotionally or refuse to ask for support",0.0,1773478931
+197452636,197452636,"Set personal boundaries clearly",0.0,1773478931
+197452636,197452636,"Ignore the personal boundaries",0.0,1773478931
+197452636,197452636,"Try to reestablish emotional connection",0.0,1773478931
+197452636,197452636,"Create emotional distance or avoid reconnecting",0.0,1773478931
+197452636,197452636,"Accept responsibility for an action",0.0,1773478931
+197452636,197452636,"Shift blame onto others",0.0,1773478931
+8058551516,8058551516,"Acknowledge a person's work",0.0,1773480118
+8058551516,8058551516,"Overlook or disregard a person's work",0.0,1773480118
+8058551516,8058551516,"Admit a mistake to a person",0.0,1773480118
+8058551516,8058551516,"Conceal or deny a mistake",0.0,1773480118
+8058551516,8058551516,"Adopt a formal tone in a conversation",0.0,1773480118
+8058551516,8058551516,"Adopt an informal or casual tone",11.85,1773480118
+8058551516,8058551516,"Agree with another person",1.5,1773480118
+8058551516,8058551516,"Disagree or contradict another person",0.0,1773480118
+8058551516,8058551516,"Allow a person to make choices",0.0,1773480118
+8058551516,8058551516,"Restrict or control a person's choices",0.0,1773480118
+8058551516,8058551516,"Apologize to a person",0.0,1773480118
+8058551516,8058551516,"Refuse to apologize or justify one's actions",0.0,1773480118
+8058551516,8058551516,"Ask for advice",3.0,1773480118
+8058551516,8058551516,"Rely solely on one's own judgment",0.0,1773480118
+8058551516,8058551516,"Ask for clarification from a person",1.5,1773480118
+8058551516,8058551516,"Assume understanding without asking",0.75,1773480118
+8058551516,8058551516,"Ask the other person for something",0.0,1773480118
+8058551516,8058551516,"Avoid making requests",0.0,1773480118
+8058551516,8058551516,"Challenge a person's thoughts",0.0,1773480118
+8058551516,8058551516,"Accept another person's views without question",0.0,1773480118
+8058551516,8058551516,"Cheer up the interlocutor",0.0,1773480118
+8058551516,8058551516,"Discourage or dampen a person's mood",0.0,1773480118
+8058551516,8058551516,"Clarify a complex idea for another person",0.0,1773480118
+8058551516,8058551516,"Obscure or confuse the idea further",0.0,1773480118
+8058551516,8058551516,"Compliment a person on something",0.0,1773480118
+8058551516,8058551516,"Criticize or ignore a person's achievements",0.0,1773480118
+8058551516,8058551516,"Convey concern about something",0.0,1773480118
+8058551516,8058551516,"Show indifference toward the issue",0.0,1773480118
+8058551516,8058551516,"Defend a person from something",0.0,1773480118
+8058551516,8058551516,"Attack or expose a person to harm",0.0,1773480118
+8058551516,8058551516,"Demonstrate politeness to another person",0.75,1773480118
+8058551516,8058551516,"Behave rudely or disrespectfully",-0.9,1773480118
+8058551516,8058551516,"Demonstrate trust in a person",0.0,1773480118
+8058551516,8058551516,"Show distrust or skepticism",0.0,1773480118
+8058551516,8058551516,"Direct attention to specific details",0.0,1773480118
+8058551516,8058551516,"Overlook or ignore details",0.0,1773480118
+8058551516,8058551516,"Display respect for the interlocutor's ideas",0.0,1773480118
+8058551516,8058551516,"Disregard or belittle the interlocutor's ideas",0.0,1773480118
+8058551516,8058551516,"Encourage hope in the interlocutor",0.0,1773480118
+8058551516,8058551516,"Instill doubt or pessimism",0.0,1773480118
+8058551516,8058551516,"Encourage positive emotions in the interlocutor",0.9,1773480118
+8058551516,8058551516,"Evoke negative emotions or discourage enthusiasm",0.0,1773480118
+8058551516,8058551516,"End the conversation in a polite way",0.0,1773480118
+8058551516,8058551516,"End the conversation abruptly or rudely",0.45,1773480118
+8058551516,8058551516,"Express a desire to communicate",7.5,1773480118
+8058551516,8058551516,"Show disinterest in communication",0.6,1773480118
+8058551516,8058551516,"Express a polite disagreement with the interlocutor",0.0,1773480118
+8058551516,8058551516,"Disagree in a rude or aggressive manner",0.0,1773480118
+8058551516,8058551516,"Express admiration to a person",0.0,1773480118
+8058551516,8058551516,"Express contempt or disdain",-1.2,1773480118
+8058551516,8058551516,"Express appreciation to a person",0.0,1773480118
+8058551516,8058551516,"Show ingratitude or indifference",0.0,1773480118
+8058551516,8058551516,"Express care for the other person",0.0,1773480118
+8058551516,8058551516,"Show indifference or neglect",0.0,1773480118
+8058551516,8058551516,"Express commitment to the relationship with the other person",0.0,1773480118
+8058551516,8058551516,"Express detachment or lack of commitment",0.0,1773480118
+8058551516,8058551516,"Express curiosity about something",4.95,1773480118
+8058551516,8058551516,"Show disinterest or dismiss curiosity",0.0,1773480118
+8058551516,8058551516,"Express doubt for something",1.5,1773480118
+8058551516,8058551516,"Express certainty or unquestioning belief",0.0,1773480118
+8058551516,8058551516,"Express empathy to a person",0.0,1773480118
+8058551516,8058551516,"Show indifference or lack of concern",0.0,1773480118
+8058551516,8058551516,"Express excitement for a person's achievements",0.0,1773480118
+8058551516,8058551516,"Show indifference or envy towards the achievements",0.0,1773480118
+8058551516,8058551516,"Express forgiveness toward the other person",0.0,1773480118
+8058551516,8058551516,"Hold a grudge or refuse to forgive",0.0,1773480118
+8058551516,8058551516,"Express genuine excitement to a person",0.9,1773480118
+8058551516,8058551516,"Display apathy or disinterest",0.0,1773480118
+8058551516,8058551516,"Express gratitude for something",0.0,1773480118
+8058551516,8058551516,"Show ingratitude or take something for granted",0.0,1773480118
+8058551516,8058551516,"Express interest in a person's thoughts",0.0,1773480118
+8058551516,8058551516,"Dismiss or ignore a person's thoughts",0.0,1773480118
+8058551516,8058551516,"Express joy towards the interlocutor",1.2,1773480118
+8058551516,8058551516,"Show indifference or negativity towards the interlocutor",0.0,1773480118
+8058551516,8058551516,"Express moral support to a person",0.0,1773480118
+8058551516,8058551516,"Discourage or criticize a person",0.0,1773480118
+8058551516,8058551516,"Express politeness to a person",2.25,1773480118
+8058551516,8058551516,"Act rudely or disrespectfully",0.0,1773480118
+8058551516,8058551516,"Express pride in the other person",0.0,1773480118
+8058551516,8058551516,"Express disappointment or indifference",0.0,1773480118
+8058551516,8058551516,"Express reassurance to the interlocutor",0.0,1773480118
+8058551516,8058551516,"Instill doubt or anxiety",0.0,1773480118
+8058551516,8058551516,"Express respect for the other person",0.0,1773480118
+8058551516,8058551516,"Show disrespect or disregard",0.0,1773480118
+8058551516,8058551516,"Express skepticism toward something",0.0,1773480118
+8058551516,8058551516,"Express unquestioning belief or certainty",0.0,1773480118
+8058551516,8058551516,"Express support for the other person's decision",0.0,1773480118
+8058551516,8058551516,"Criticize or oppose the decision",0.0,1773480118
+8058551516,8058551516,"Express trust in a person",0.0,1773480118
+8058551516,8058551516,"Show distrust or suspicion",0.0,1773480118
+8058551516,8058551516,"Express understanding to another person",0.9,1773480118
+8058551516,8058551516,"Show indifference or disregard for their perspective",0.0,1773480118
+8058551516,8058551516,"Express warmth to the interlocutor",0.75,1773480118
+8058551516,8058551516,"Act distant or emotionally cold",-1.05,1773480118
+8058551516,8058551516,"Express willingness to compromise",0.0,1773480118
+8058551516,8058551516,"Insist on one's own position without flexibility",0.0,1773480118
+8058551516,8058551516,"Express willingness to help the other person",1.95,1773480118
+8058551516,8058551516,"Refuse to offer help or show indifference",0.0,1773480118
+8058551516,8058551516,"Give a compliment to a person",0.0,1773480118
+8058551516,8058551516,"Give a person constructive advice",0.0,1773480118
+8058551516,8058551516,"Provide misleading or harmful advice",0.0,1773480118
+8058551516,8058551516,"Give a person constructive criticism",0.0,1773480118
+8058551516,8058551516,"Give only praise without feedback",0.0,1773480118
+8058551516,8058551516,"Give a person credit for something",0.0,1773480118
+8058551516,8058551516,"Overlook or take credit for someone else's work",0.0,1773480118
+8058551516,8058551516,"Give a sincere compliment to the interlocutor",0.0,1773480118
+8058551516,8058551516,"Give a forced or insincere compliment",0.0,1773480118
+8058551516,8058551516,"Greet the other person",4.5,1773480118
+8058551516,8058551516,"Ignore the other person or remain silent",0.0,1773480118
+8058551516,8058551516,"Help a person restore their confidence",0.0,1773480118
+8058551516,8058551516,"Undermine a person's confidence",0.0,1773480118
+8058551516,8058551516,"Inspire a person in something",0.0,1773480118
+8058551516,8058551516,"Discourage or demotivate a person",0.0,1773480118
+8058551516,8058551516,"Invite a peer to share thoughts on something",3.0,1773480118
+8058551516,8058551516,"Exclude a peer from the discussion",0.0,1773480118
+8058551516,8058551516,"Maintain a friendly and approachable tone",8.55,1773480118
+8058551516,8058551516,"Use a cold or hostile tone",0.0,1773480118
+8058551516,8058551516,"Make something clearer to understanding",1.5,1773480118
+8058551516,8058551516,"Make something more confusing or obscure",0.0,1773480118
+8058551516,8058551516,"Motivate a person for something",0.0,1773480118
+8058551516,8058551516,"Discourage or demoralize a person",0.0,1773480118
+8058551516,8058551516,"Offer a compromise to a person",0.0,1773480118
+8058551516,8058551516,"Offer a sincere apology to a person",0.0,1773480118
+8058551516,8058551516,"Refuse to acknowledge wrongdoing",0.0,1773480118
+8058551516,8058551516,"Offer an opinion to a person",0.0,1773480118
+8058551516,8058551516,"Withhold or refuse to share an opinion",0.0,1773480118
+8058551516,8058551516,"Offer assistance to a person",0.0,1773480118
+8058551516,8058551516,"Refuse to help or ignore a person's need",0.0,1773480118
+8058551516,8058551516,"Offer comfort to a person",0.0,1773480118
+8058551516,8058551516,"Dismiss or ignore a person's distress",0.0,1773480118
+8058551516,8058551516,"Offer condolences to a person",0.0,1773480118
+8058551516,8058551516,"Ignore or downplay a person's loss",0.0,1773480118
+8058551516,8058551516,"Offer constructive feedback to a person",0.0,1773480118
+8058551516,8058551516,"Give vague or unhelpful feedback",0.0,1773480118
+8058551516,8058551516,"Offer emotional support to a person",0.0,1773480118
+8058551516,8058551516,"Show indifference to a person's emotional state",0.0,1773480118
+8058551516,8058551516,"Offer forgiveness to a person",0.0,1773480118
+8058551516,8058551516,"Hold a grudge and refuse to forgive",0.0,1773480118
+8058551516,8058551516,"Offer help to a person",0.0,1773480118
+8058551516,8058551516,"Ignore a person's difficulties and refuse to assist",0.0,1773480118
+8058551516,8058551516,"Offer mentorship to a person",0.0,1773480118
+8058551516,8058551516,"Withhold guidance or refuse to mentor",0.0,1773480118
+8058551516,8058551516,"Offer reassurance to a person",0.0,1773480118
+8058551516,8058551516,"Instill doubt or insecurity in a person",0.0,1773480118
+8058551516,8058551516,"Offer sincere praise to a person",0.0,1773480118
+8058551516,8058551516,"Criticize or belittle a person",0.0,1773480118
+8058551516,8058551516,"Offer solidarity to a person",0.0,1773480118
+8058551516,8058551516,"Distance oneself or show indifference",0.0,1773480118
+8058551516,8058551516,"Offer to mediate a conflict",0.0,1773480118
+8058551516,8058551516,"Escalate or ignore the conflict",0.0,1773480118
+8058551516,8058551516,"Persuade a person to change their perspective",0.0,1773480118
+8058551516,8058551516,"Discourage open-mindedness and reinforce rigid beliefs",0.0,1773480118
+8058551516,8058551516,"Persuade another person to agree",0.0,1773480118
+8058551516,8058551516,"Encourage a person to maintain their original stance",0.0,1773480118
+8058551516,8058551516,"Provide a hint to another person",0.0,1773480118
+8058551516,8058551516,"Withhold helpful guidance or mislead",0.0,1773480118
+8058551516,8058551516,"Provide a person with information",0.0,1773480118
+8058551516,8058551516,"Withhold or distort information",0.0,1773480118
+8058551516,8058551516,"Provide emotional support to the interlocutor",0.0,1773480118
+8058551516,8058551516,"Dismiss or invalidate a person's emotions",0.0,1773480118
+8058551516,8058551516,"Respect a person's personal boundaries",0.0,1773480118
+8058551516,8058551516,"Disregard or violate a person's boundaries",0.0,1773480118
+8058551516,8058551516,"Seek compromise with a person",0.0,1773480118
+8058551516,8058551516,"Share excitement with the interlocutor",0.0,1773480118
+8058551516,8058551516,"Remain indifferent or dismiss another person's excitement",0.0,1773480118
+8058551516,8058551516,"Share knowledge with a person",0.0,1773480118
+8058551516,8058551516,"Withhold knowledge or refuse to share information",0.0,1773480118
+8058551516,8058551516,"Share positive emotions with the interlocutor",2.7,1773480118
+8058551516,8058551516,"Express negativity or indifference",0.0,1773480118
+8058551516,8058551516,"Show empathy towards the interlocutor",0.75,1773480118
+8058551516,8058551516,"Dismiss or invalidate the interlocutor's feelings",0.0,1773480118
+8058551516,8058551516,"Show loyalty to a person",0.0,1773480118
+8058551516,8058551516,"Betray or act disloyally toward a person",0.0,1773480118
+8058551516,8058551516,"Show patience to a person",0.0,1773480118
+8058551516,8058551516,"React with frustration or impatience",0.0,1773480118
+8058551516,8058551516,"Thank the other person for something",0.0,1773480118
+8058551516,8058551516,"Overlook or fail to acknowledge another person's efforts",0.0,1773480118
+8058551516,8058551516,"Use humor in a conversation",2.85,1773480118
+8058551516,8058551516,"Maintain a serious or rigid demeanor",0.0,1773480118
+8058551516,8058551516,"Use a respectful tone during conversation",0.0,1773480118
+8058551516,8058551516,"Use a harsh or dismissive tone",0.0,1773480118
+8058551516,8058551516,"Independently make a decision",0.0,1773480118
+8058551516,8058551516,"Avoid making a decision",0.0,1773480118
+8058551516,8058551516,"Provide helpful suggestions",0.0,1773480118
+8058551516,8058551516,"Force the other person to find a solution alone",0.0,1773480118
+8058551516,8058551516,"Clearly explain the details",0.0,1773480118
+8058551516,8058551516,"Refuse to explain anything",0.0,1773480118
+8058551516,8058551516,"Offer assistance when needed",0.0,1773480118
+8058551516,8058551516,"Refuse to help",0.0,1773480118
+8058551516,8058551516,"Stand by one's opinion",0.0,1773480118
+8058551516,8058551516,"Give up one's opinion easily",0.0,1773480118
+8058551516,8058551516,"Recognize the importance of the details",0.0,1773480118
+8058551516,8058551516,"Ignore or dismiss the details",0.0,1773480118
+8058551516,8058551516,"Respond in an optimistic way",0.0,1773480118
+8058551516,8058551516,"Respond in a pessimistic way",0.0,1773480118
+8058551516,8058551516,"Acknowledge the other person's point",0.0,1773480118
+8058551516,8058551516,"Overlook or deny the point",0.0,1773480118
+8058551516,8058551516,"Demonstrate genuine interest",1.5,1773480118
+8058551516,8058551516,"Show disinterest or boredom",-1.2,1773480118
+8058551516,8058551516,"Address the doubt with clarity and respect",0.0,1773480118
+8058551516,8058551516,"Respond with condescension or avoidance",0.0,1773480118
+8058551516,8058551516,"Openly share one's feelings",0.0,1773480118
+8058551516,8058551516,"Hide or suppress feelings",0.0,1773480118
+8058551516,8058551516,"Contribute related ideas to the discussion",0.0,1773480118
+8058551516,8058551516,"Withhold ideas or stay silent",0.0,1773480118
+8058551516,8058551516,"Clarify the reasons for skepticism",0.0,1773480118
+8058551516,8058551516,"Reinforce confusion or ambiguity",0.0,1773480118
+8058551516,8058551516,"Seek further guidance",0.0,1773480118
+8058551516,8058551516,"Pretend to understand or avoid asking",0.0,1773480118
+8058551516,8058551516,"Acknowledge the person's opinion",0.0,1773480118
+8058551516,8058551516,"Disregard or dismiss the opinion",0.0,1773480118
+8058551516,8058551516,"Express a sense of relief",0.0,1773480118
+8058551516,8058551516,"Show continued tension or stress",0.0,1773480118
+8058551516,8058551516,"Take the new perspective into consideration",0.0,1773480118
+8058551516,8058551516,"Reject the new perspective",0.0,1773480118
+8058551516,8058551516,"Express agreement clearly",0.0,1773480118
+8058551516,8058551516,"Express disagreement",0.0,1773480118
+8058551516,8058551516,"Ask for a person's opinion",0.0,1773480118
+8058551516,8058551516,"Dismiss or ignore a person's opinion",0.0,1773480118
+8058551516,8058551516,"Ask for acknowledgment",0.0,1773480118
+8058551516,8058551516,"Deny the need for acknowledgment",0.0,1773480118
+8058551516,8058551516,"Ask for apology",0.0,1773480118
+8058551516,8058551516,"Refuse to address wrongdoing or let it go silently",0.0,1773480118
+8058551516,8058551516,"Attempt to restore dialogue respectfully",0.0,1773480118
+8058551516,8058551516,"End or avoid dialogue abruptly",0.0,1773480118
+8058551516,8058551516,"Engage in small talk with a person",1.5,1773480118
+8058551516,8058551516,"Avoid small talk or remain silent",0.0,1773480118
+8058551516,8058551516,"Explain one's actual thoughts or feelings",0.0,1773480118
+8058551516,8058551516,"Refuse to explain thoughts or feelings",0.0,1773480118
+8058551516,8058551516,"Express emotional resilience",0.0,1773480118
+8058551516,8058551516,"Show emotional fragility",0.0,1773480118
+8058551516,8058551516,"Hold a person accountable",0.0,1773480118
+8058551516,8058551516,"Avoid responsibility or ignore it",0.0,1773480118
+8058551516,8058551516,"Insist on starting a discussion",0.0,1773480118
+8058551516,8058551516,"Refuse to talk or shut down communication",0.0,1773480118
+8058551516,8058551516,"Reassert one's self-worth calmly",0.0,1773480118
+8058551516,8058551516,"Undermine one's own worth",0.0,1773480118
+8058551516,8058551516,"Seek emotional support",0.0,1773480118
+8058551516,8058551516,"Withdraw emotionally or refuse to ask for support",0.0,1773480118
+8058551516,8058551516,"Set personal boundaries clearly",0.0,1773480118
+8058551516,8058551516,"Ignore the personal boundaries",0.0,1773480118
+8058551516,8058551516,"Try to reestablish emotional connection",0.0,1773480118
+8058551516,8058551516,"Create emotional distance or avoid reconnecting",0.0,1773480118
+8058551516,8058551516,"Accept responsibility for an action",0.0,1773480118
+8058551516,8058551516,"Shift blame onto others",0.0,1773480118
+593481701,593481701,"Acknowledge a person's work",0.0,1773480008
+593481701,593481701,"Overlook or disregard a person's work",0.0,1773480008
+593481701,593481701,"Admit a mistake to a person",0.0,1773480008
+593481701,593481701,"Conceal or deny a mistake",0.0,1773480008
+593481701,593481701,"Adopt a formal tone in a conversation",0.0,1773480008
+593481701,593481701,"Adopt an informal or casual tone",3.75,1773480008
+593481701,593481701,"Agree with another person",0.0,1773480008
+593481701,593481701,"Disagree or contradict another person",0.0,1773480008
+593481701,593481701,"Allow a person to make choices",0.0,1773480008
+593481701,593481701,"Restrict or control a person's choices",0.0,1773480008
+593481701,593481701,"Apologize to a person",0.0,1773480008
+593481701,593481701,"Refuse to apologize or justify one's actions",0.0,1773480008
+593481701,593481701,"Ask for advice",2.55,1773480008
+593481701,593481701,"Rely solely on one's own judgment",0.0,1773480008
+593481701,593481701,"Ask for clarification from a person",1.5,1773480008
+593481701,593481701,"Assume understanding without asking",0.0,1773480008
+593481701,593481701,"Ask the other person for something",0.0,1773480008
+593481701,593481701,"Avoid making requests",0.0,1773480008
+593481701,593481701,"Challenge a person's thoughts",0.0,1773480008
+593481701,593481701,"Accept another person's views without question",0.0,1773480008
+593481701,593481701,"Cheer up the interlocutor",0.0,1773480008
+593481701,593481701,"Discourage or dampen a person's mood",0.0,1773480008
+593481701,593481701,"Clarify a complex idea for another person",0.0,1773480008
+593481701,593481701,"Obscure or confuse the idea further",0.0,1773480008
+593481701,593481701,"Compliment a person on something",0.0,1773480008
+593481701,593481701,"Criticize or ignore a person's achievements",0.0,1773480008
+593481701,593481701,"Convey concern about something",0.0,1773480008
+593481701,593481701,"Show indifference toward the issue",0.0,1773480008
+593481701,593481701,"Defend a person from something",0.0,1773480008
+593481701,593481701,"Attack or expose a person to harm",0.0,1773480008
+593481701,593481701,"Demonstrate politeness to another person",0.0,1773480008
+593481701,593481701,"Behave rudely or disrespectfully",0.0,1773480008
+593481701,593481701,"Demonstrate trust in a person",0.0,1773480008
+593481701,593481701,"Show distrust or skepticism",0.0,1773480008
+593481701,593481701,"Direct attention to specific details",0.0,1773480008
+593481701,593481701,"Overlook or ignore details",0.0,1773480008
+593481701,593481701,"Display respect for the interlocutor's ideas",0.0,1773480008
+593481701,593481701,"Disregard or belittle the interlocutor's ideas",0.0,1773480008
+593481701,593481701,"Encourage hope in the interlocutor",0.0,1773480008
+593481701,593481701,"Instill doubt or pessimism",0.0,1773480008
+593481701,593481701,"Encourage positive emotions in the interlocutor",0.0,1773480008
+593481701,593481701,"Evoke negative emotions or discourage enthusiasm",0.0,1773480008
+593481701,593481701,"End the conversation in a polite way",0.0,1773480008
+593481701,593481701,"End the conversation abruptly or rudely",0.0,1773480008
+593481701,593481701,"Express a desire to communicate",1.5,1773480008
+593481701,593481701,"Show disinterest in communication",0.0,1773480008
+593481701,593481701,"Express a polite disagreement with the interlocutor",0.0,1773480008
+593481701,593481701,"Disagree in a rude or aggressive manner",0.0,1773480008
+593481701,593481701,"Express admiration to a person",0.0,1773480008
+593481701,593481701,"Express contempt or disdain",0.0,1773480008
+593481701,593481701,"Express appreciation to a person",0.0,1773480008
+593481701,593481701,"Show ingratitude or indifference",0.0,1773480008
+593481701,593481701,"Express care for the other person",0.0,1773480008
+593481701,593481701,"Show indifference or neglect",0.0,1773480008
+593481701,593481701,"Express commitment to the relationship with the other person",0.0,1773480008
+593481701,593481701,"Express detachment or lack of commitment",0.0,1773480008
+593481701,593481701,"Express curiosity about something",4.2,1773480008
+593481701,593481701,"Show disinterest or dismiss curiosity",0.0,1773480008
+593481701,593481701,"Express doubt for something",0.0,1773480008
+593481701,593481701,"Express certainty or unquestioning belief",0.0,1773480008
+593481701,593481701,"Express empathy to a person",0.0,1773480008
+593481701,593481701,"Show indifference or lack of concern",0.0,1773480008
+593481701,593481701,"Express excitement for a person's achievements",0.0,1773480008
+593481701,593481701,"Show indifference or envy towards the achievements",0.0,1773480008
+593481701,593481701,"Express forgiveness toward the other person",0.0,1773480008
+593481701,593481701,"Hold a grudge or refuse to forgive",0.0,1773480008
+593481701,593481701,"Express genuine excitement to a person",0.0,1773480008
+593481701,593481701,"Display apathy or disinterest",0.0,1773480008
+593481701,593481701,"Express gratitude for something",0.0,1773480008
+593481701,593481701,"Show ingratitude or take something for granted",0.0,1773480008
+593481701,593481701,"Express interest in a person's thoughts",0.0,1773480008
+593481701,593481701,"Dismiss or ignore a person's thoughts",0.0,1773480008
+593481701,593481701,"Express joy towards the interlocutor",0.0,1773480008
+593481701,593481701,"Show indifference or negativity towards the interlocutor",0.0,1773480008
+593481701,593481701,"Express moral support to a person",0.0,1773480008
+593481701,593481701,"Discourage or criticize a person",0.0,1773480008
+593481701,593481701,"Express politeness to a person",1.5,1773480008
+593481701,593481701,"Act rudely or disrespectfully",0.0,1773480008
+593481701,593481701,"Express pride in the other person",0.0,1773480008
+593481701,593481701,"Express disappointment or indifference",0.0,1773480008
+593481701,593481701,"Express reassurance to the interlocutor",0.0,1773480008
+593481701,593481701,"Instill doubt or anxiety",0.0,1773480008
+593481701,593481701,"Express respect for the other person",0.0,1773480008
+593481701,593481701,"Show disrespect or disregard",0.0,1773480008
+593481701,593481701,"Express skepticism toward something",0.0,1773480008
+593481701,593481701,"Express unquestioning belief or certainty",0.0,1773480008
+593481701,593481701,"Express support for the other person's decision",0.0,1773480008
+593481701,593481701,"Criticize or oppose the decision",0.0,1773480008
+593481701,593481701,"Express trust in a person",0.0,1773480008
+593481701,593481701,"Show distrust or suspicion",0.0,1773480008
+593481701,593481701,"Express understanding to another person",0.0,1773480008
+593481701,593481701,"Show indifference or disregard for their perspective",0.0,1773480008
+593481701,593481701,"Express warmth to the interlocutor",0.0,1773480008
+593481701,593481701,"Act distant or emotionally cold",0.0,1773480008
+593481701,593481701,"Express willingness to compromise",0.0,1773480008
+593481701,593481701,"Insist on one's own position without flexibility",0.0,1773480008
+593481701,593481701,"Express willingness to help the other person",0.0,1773480008
+593481701,593481701,"Refuse to offer help or show indifference",0.0,1773480008
+593481701,593481701,"Give a compliment to a person",0.0,1773480008
+593481701,593481701,"Give a person constructive advice",0.0,1773480008
+593481701,593481701,"Provide misleading or harmful advice",0.0,1773480008
+593481701,593481701,"Give a person constructive criticism",0.0,1773480008
+593481701,593481701,"Give only praise without feedback",0.0,1773480008
+593481701,593481701,"Give a person credit for something",0.0,1773480008
+593481701,593481701,"Overlook or take credit for someone else's work",0.0,1773480008
+593481701,593481701,"Give a sincere compliment to the interlocutor",0.0,1773480008
+593481701,593481701,"Give a forced or insincere compliment",0.0,1773480008
+593481701,593481701,"Greet the other person",1.5,1773480008
+593481701,593481701,"Ignore the other person or remain silent",0.0,1773480008
+593481701,593481701,"Help a person restore their confidence",0.0,1773480008
+593481701,593481701,"Undermine a person's confidence",0.0,1773480008
+593481701,593481701,"Inspire a person in something",0.0,1773480008
+593481701,593481701,"Discourage or demotivate a person",0.0,1773480008
+593481701,593481701,"Invite a peer to share thoughts on something",1.275,1773480008
+593481701,593481701,"Exclude a peer from the discussion",0.0,1773480008
+593481701,593481701,"Maintain a friendly and approachable tone",3.15,1773480008
+593481701,593481701,"Use a cold or hostile tone",0.0,1773480008
+593481701,593481701,"Make something clearer to understanding",0.0,1773480008
+593481701,593481701,"Make something more confusing or obscure",0.0,1773480008
+593481701,593481701,"Motivate a person for something",0.0,1773480008
+593481701,593481701,"Discourage or demoralize a person",0.0,1773480008
+593481701,593481701,"Offer a compromise to a person",0.0,1773480008
+593481701,593481701,"Offer a sincere apology to a person",0.0,1773480008
+593481701,593481701,"Refuse to acknowledge wrongdoing",0.0,1773480008
+593481701,593481701,"Offer an opinion to a person",0.0,1773480008
+593481701,593481701,"Withhold or refuse to share an opinion",0.0,1773480008
+593481701,593481701,"Offer assistance to a person",0.0,1773480008
+593481701,593481701,"Refuse to help or ignore a person's need",0.0,1773480008
+593481701,593481701,"Offer comfort to a person",0.0,1773480008
+593481701,593481701,"Dismiss or ignore a person's distress",0.0,1773480008
+593481701,593481701,"Offer condolences to a person",0.0,1773480008
+593481701,593481701,"Ignore or downplay a person's loss",0.0,1773480008
+593481701,593481701,"Offer constructive feedback to a person",0.0,1773480008
+593481701,593481701,"Give vague or unhelpful feedback",0.0,1773480008
+593481701,593481701,"Offer emotional support to a person",0.0,1773480008
+593481701,593481701,"Show indifference to a person's emotional state",0.0,1773480008
+593481701,593481701,"Offer forgiveness to a person",0.0,1773480008
+593481701,593481701,"Hold a grudge and refuse to forgive",0.0,1773480008
+593481701,593481701,"Offer help to a person",0.0,1773480008
+593481701,593481701,"Ignore a person's difficulties and refuse to assist",0.0,1773480008
+593481701,593481701,"Offer mentorship to a person",0.0,1773480008
+593481701,593481701,"Withhold guidance or refuse to mentor",0.0,1773480008
+593481701,593481701,"Offer reassurance to a person",0.0,1773480008
+593481701,593481701,"Instill doubt or insecurity in a person",0.0,1773480008
+593481701,593481701,"Offer sincere praise to a person",0.0,1773480008
+593481701,593481701,"Criticize or belittle a person",0.0,1773480008
+593481701,593481701,"Offer solidarity to a person",0.0,1773480008
+593481701,593481701,"Distance oneself or show indifference",0.0,1773480008
+593481701,593481701,"Offer to mediate a conflict",0.0,1773480008
+593481701,593481701,"Escalate or ignore the conflict",0.0,1773480008
+593481701,593481701,"Persuade a person to change their perspective",0.0,1773480008
+593481701,593481701,"Discourage open-mindedness and reinforce rigid beliefs",0.0,1773480008
+593481701,593481701,"Persuade another person to agree",0.0,1773480008
+593481701,593481701,"Encourage a person to maintain their original stance",0.0,1773480008
+593481701,593481701,"Provide a hint to another person",0.0,1773480008
+593481701,593481701,"Withhold helpful guidance or mislead",0.0,1773480008
+593481701,593481701,"Provide a person with information",0.0,1773480008
+593481701,593481701,"Withhold or distort information",0.0,1773480008
+593481701,593481701,"Provide emotional support to the interlocutor",0.0,1773480008
+593481701,593481701,"Dismiss or invalidate a person's emotions",0.0,1773480008
+593481701,593481701,"Respect a person's personal boundaries",0.0,1773480008
+593481701,593481701,"Disregard or violate a person's boundaries",0.0,1773480008
+593481701,593481701,"Seek compromise with a person",0.0,1773480008
+593481701,593481701,"Share excitement with the interlocutor",0.0,1773480008
+593481701,593481701,"Remain indifferent or dismiss another person's excitement",0.0,1773480008
+593481701,593481701,"Share knowledge with a person",0.0,1773480008
+593481701,593481701,"Withhold knowledge or refuse to share information",0.0,1773480008
+593481701,593481701,"Share positive emotions with the interlocutor",0.0,1773480008
+593481701,593481701,"Express negativity or indifference",0.0,1773480008
+593481701,593481701,"Show empathy towards the interlocutor",0.0,1773480008
+593481701,593481701,"Dismiss or invalidate the interlocutor's feelings",0.0,1773480008
+593481701,593481701,"Show loyalty to a person",0.0,1773480008
+593481701,593481701,"Betray or act disloyally toward a person",0.0,1773480008
+593481701,593481701,"Show patience to a person",0.0,1773480008
+593481701,593481701,"React with frustration or impatience",0.0,1773480008
+593481701,593481701,"Thank the other person for something",0.0,1773480008
+593481701,593481701,"Overlook or fail to acknowledge another person's efforts",0.0,1773480008
+593481701,593481701,"Use humor in a conversation",0.0,1773480008
+593481701,593481701,"Maintain a serious or rigid demeanor",0.0,1773480008
+593481701,593481701,"Use a respectful tone during conversation",0.0,1773480008
+593481701,593481701,"Use a harsh or dismissive tone",0.0,1773480008
+593481701,593481701,"Independently make a decision",0.0,1773480008
+593481701,593481701,"Avoid making a decision",0.0,1773480008
+593481701,593481701,"Provide helpful suggestions",0.0,1773480008
+593481701,593481701,"Force the other person to find a solution alone",0.0,1773480008
+593481701,593481701,"Clearly explain the details",0.0,1773480008
+593481701,593481701,"Refuse to explain anything",0.0,1773480008
+593481701,593481701,"Offer assistance when needed",0.0,1773480008
+593481701,593481701,"Refuse to help",0.0,1773480008
+593481701,593481701,"Stand by one's opinion",0.0,1773480008
+593481701,593481701,"Give up one's opinion easily",0.0,1773480008
+593481701,593481701,"Recognize the importance of the details",0.0,1773480008
+593481701,593481701,"Ignore or dismiss the details",0.0,1773480008
+593481701,593481701,"Respond in an optimistic way",0.0,1773480008
+593481701,593481701,"Respond in a pessimistic way",0.0,1773480008
+593481701,593481701,"Acknowledge the other person's point",0.0,1773480008
+593481701,593481701,"Overlook or deny the point",0.0,1773480008
+593481701,593481701,"Demonstrate genuine interest",1.125,1773480008
+593481701,593481701,"Show disinterest or boredom",0.0,1773480008
+593481701,593481701,"Address the doubt with clarity and respect",0.0,1773480008
+593481701,593481701,"Respond with condescension or avoidance",0.0,1773480008
+593481701,593481701,"Openly share one's feelings",0.0,1773480008
+593481701,593481701,"Hide or suppress feelings",0.0,1773480008
+593481701,593481701,"Contribute related ideas to the discussion",0.0,1773480008
+593481701,593481701,"Withhold ideas or stay silent",0.0,1773480008
+593481701,593481701,"Clarify the reasons for skepticism",0.0,1773480008
+593481701,593481701,"Reinforce confusion or ambiguity",0.0,1773480008
+593481701,593481701,"Seek further guidance",0.0,1773480008
+593481701,593481701,"Pretend to understand or avoid asking",0.0,1773480008
+593481701,593481701,"Acknowledge the person's opinion",0.0,1773480008
+593481701,593481701,"Disregard or dismiss the opinion",0.0,1773480008
+593481701,593481701,"Express a sense of relief",0.0,1773480008
+593481701,593481701,"Show continued tension or stress",0.0,1773480008
+593481701,593481701,"Take the new perspective into consideration",0.0,1773480008
+593481701,593481701,"Reject the new perspective",0.0,1773480008
+593481701,593481701,"Express agreement clearly",0.0,1773480008
+593481701,593481701,"Express disagreement",0.0,1773480008
+593481701,593481701,"Ask for a person's opinion",0.0,1773480008
+593481701,593481701,"Dismiss or ignore a person's opinion",0.0,1773480008
+593481701,593481701,"Ask for acknowledgment",0.0,1773480008
+593481701,593481701,"Deny the need for acknowledgment",0.0,1773480008
+593481701,593481701,"Ask for apology",0.0,1773480008
+593481701,593481701,"Refuse to address wrongdoing or let it go silently",0.0,1773480008
+593481701,593481701,"Attempt to restore dialogue respectfully",0.0,1773480008
+593481701,593481701,"End or avoid dialogue abruptly",0.0,1773480008
+593481701,593481701,"Engage in small talk with a person",0.0,1773480008
+593481701,593481701,"Avoid small talk or remain silent",0.0,1773480008
+593481701,593481701,"Explain one's actual thoughts or feelings",0.0,1773480008
+593481701,593481701,"Refuse to explain thoughts or feelings",0.0,1773480008
+593481701,593481701,"Express emotional resilience",0.0,1773480008
+593481701,593481701,"Show emotional fragility",0.0,1773480008
+593481701,593481701,"Hold a person accountable",0.0,1773480008
+593481701,593481701,"Avoid responsibility or ignore it",0.0,1773480008
+593481701,593481701,"Insist on starting a discussion",0.0,1773480008
+593481701,593481701,"Refuse to talk or shut down communication",0.0,1773480008
+593481701,593481701,"Reassert one's self-worth calmly",0.0,1773480008
+593481701,593481701,"Undermine one's own worth",0.0,1773480008
+593481701,593481701,"Seek emotional support",0.0,1773480008
+593481701,593481701,"Withdraw emotionally or refuse to ask for support",0.0,1773480008
+593481701,593481701,"Set personal boundaries clearly",0.0,1773480008
+593481701,593481701,"Ignore the personal boundaries",0.0,1773480008
+593481701,593481701,"Try to reestablish emotional connection",0.0,1773480008
+593481701,593481701,"Create emotional distance or avoid reconnecting",0.0,1773480008
+593481701,593481701,"Accept responsibility for an action",0.0,1773480008
+593481701,593481701,"Shift blame onto others",0.0,1773480008
+523160298,523160298,"Acknowledge a person's work",0.0,1773479753
+523160298,523160298,"Overlook or disregard a person's work",0.0,1773479753
+523160298,523160298,"Admit a mistake to a person",0.0,1773479753
+523160298,523160298,"Conceal or deny a mistake",0.0,1773479753
+523160298,523160298,"Adopt a formal tone in a conversation",0.0,1773479753
+523160298,523160298,"Adopt an informal or casual tone",4.5,1773479753
+523160298,523160298,"Agree with another person",0.0,1773479753
+523160298,523160298,"Disagree or contradict another person",1.5,1773479753
+523160298,523160298,"Allow a person to make choices",0.0,1773479753
+523160298,523160298,"Restrict or control a person's choices",0.0,1773479753
+523160298,523160298,"Apologize to a person",0.0,1773479753
+523160298,523160298,"Refuse to apologize or justify one's actions",0.0,1773479753
+523160298,523160298,"Ask for advice",1.5,1773479753
+523160298,523160298,"Rely solely on one's own judgment",0.0,1773479753
+523160298,523160298,"Ask for clarification from a person",4.5,1773479753
+523160298,523160298,"Assume understanding without asking",0.0,1773479753
+523160298,523160298,"Ask the other person for something",0.0,1773479753
+523160298,523160298,"Avoid making requests",0.0,1773479753
+523160298,523160298,"Challenge a person's thoughts",0.0,1773479753
+523160298,523160298,"Accept another person's views without question",0.0,1773479753
+523160298,523160298,"Cheer up the interlocutor",0.0,1773479753
+523160298,523160298,"Discourage or dampen a person's mood",0.0,1773479753
+523160298,523160298,"Clarify a complex idea for another person",0.0,1773479753
+523160298,523160298,"Obscure or confuse the idea further",0.0,1773479753
+523160298,523160298,"Compliment a person on something",0.0,1773479753
+523160298,523160298,"Criticize or ignore a person's achievements",0.0,1773479753
+523160298,523160298,"Convey concern about something",0.0,1773479753
+523160298,523160298,"Show indifference toward the issue",0.0,1773479753
+523160298,523160298,"Defend a person from something",0.0,1773479753
+523160298,523160298,"Attack or expose a person to harm",0.0,1773479753
+523160298,523160298,"Demonstrate politeness to another person",0.0,1773479753
+523160298,523160298,"Behave rudely or disrespectfully",1.5,1773479753
+523160298,523160298,"Demonstrate trust in a person",0.0,1773479753
+523160298,523160298,"Show distrust or skepticism",0.0,1773479753
+523160298,523160298,"Direct attention to specific details",0.0,1773479753
+523160298,523160298,"Overlook or ignore details",0.0,1773479753
+523160298,523160298,"Display respect for the interlocutor's ideas",0.0,1773479753
+523160298,523160298,"Disregard or belittle the interlocutor's ideas",0.0,1773479753
+523160298,523160298,"Encourage hope in the interlocutor",0.0,1773479753
+523160298,523160298,"Instill doubt or pessimism",0.0,1773479753
+523160298,523160298,"Encourage positive emotions in the interlocutor",0.0,1773479753
+523160298,523160298,"Evoke negative emotions or discourage enthusiasm",0.0,1773479753
+523160298,523160298,"End the conversation in a polite way",0.0,1773479753
+523160298,523160298,"End the conversation abruptly or rudely",0.0,1773479753
+523160298,523160298,"Express a desire to communicate",0.0,1773479753
+523160298,523160298,"Show disinterest in communication",0.0,1773479753
+523160298,523160298,"Express a polite disagreement with the interlocutor",0.0,1773479753
+523160298,523160298,"Disagree in a rude or aggressive manner",0.0,1773479753
+523160298,523160298,"Express admiration to a person",0.0,1773479753
+523160298,523160298,"Express contempt or disdain",1.5,1773479753
+523160298,523160298,"Express appreciation to a person",0.0,1773479753
+523160298,523160298,"Show ingratitude or indifference",0.0,1773479753
+523160298,523160298,"Express care for the other person",0.0,1773479753
+523160298,523160298,"Show indifference or neglect",0.0,1773479753
+523160298,523160298,"Express commitment to the relationship with the other person",0.0,1773479753
+523160298,523160298,"Express detachment or lack of commitment",0.0,1773479753
+523160298,523160298,"Express curiosity about something",6.0,1773479753
+523160298,523160298,"Show disinterest or dismiss curiosity",0.0,1773479753
+523160298,523160298,"Express doubt for something",1.5,1773479753
+523160298,523160298,"Express certainty or unquestioning belief",0.0,1773479753
+523160298,523160298,"Express empathy to a person",0.0,1773479753
+523160298,523160298,"Show indifference or lack of concern",0.0,1773479753
+523160298,523160298,"Express excitement for a person's achievements",0.0,1773479753
+523160298,523160298,"Show indifference or envy towards the achievements",0.0,1773479753
+523160298,523160298,"Express forgiveness toward the other person",0.0,1773479753
+523160298,523160298,"Hold a grudge or refuse to forgive",0.0,1773479753
+523160298,523160298,"Express genuine excitement to a person",0.0,1773479753
+523160298,523160298,"Display apathy or disinterest",0.0,1773479753
+523160298,523160298,"Express gratitude for something",0.0,1773479753
+523160298,523160298,"Show ingratitude or take something for granted",0.0,1773479753
+523160298,523160298,"Express interest in a person's thoughts",0.0,1773479753
+523160298,523160298,"Dismiss or ignore a person's thoughts",0.0,1773479753
+523160298,523160298,"Express joy towards the interlocutor",0.0,1773479753
+523160298,523160298,"Show indifference or negativity towards the interlocutor",0.0,1773479753
+523160298,523160298,"Express moral support to a person",0.0,1773479753
+523160298,523160298,"Discourage or criticize a person",0.0,1773479753
+523160298,523160298,"Express politeness to a person",0.0,1773479753
+523160298,523160298,"Act rudely or disrespectfully",0.0,1773479753
+523160298,523160298,"Express pride in the other person",0.0,1773479753
+523160298,523160298,"Express disappointment or indifference",0.0,1773479753
+523160298,523160298,"Express reassurance to the interlocutor",0.0,1773479753
+523160298,523160298,"Instill doubt or anxiety",0.0,1773479753
+523160298,523160298,"Express respect for the other person",0.0,1773479753
+523160298,523160298,"Show disrespect or disregard",1.5,1773479753
+523160298,523160298,"Express skepticism toward something",1.5,1773479753
+523160298,523160298,"Express unquestioning belief or certainty",0.0,1773479753
+523160298,523160298,"Express support for the other person's decision",0.0,1773479753
+523160298,523160298,"Criticize or oppose the decision",0.0,1773479753
+523160298,523160298,"Express trust in a person",0.0,1773479753
+523160298,523160298,"Show distrust or suspicion",1.5,1773479753
+523160298,523160298,"Express understanding to another person",0.0,1773479753
+523160298,523160298,"Show indifference or disregard for their perspective",0.0,1773479753
+523160298,523160298,"Express warmth to the interlocutor",0.0,1773479753
+523160298,523160298,"Act distant or emotionally cold",0.0,1773479753
+523160298,523160298,"Express willingness to compromise",0.0,1773479753
+523160298,523160298,"Insist on one's own position without flexibility",0.0,1773479753
+523160298,523160298,"Express willingness to help the other person",0.0,1773479753
+523160298,523160298,"Refuse to offer help or show indifference",0.0,1773479753
+523160298,523160298,"Give a compliment to a person",0.0,1773479753
+523160298,523160298,"Give a person constructive advice",0.0,1773479753
+523160298,523160298,"Provide misleading or harmful advice",0.0,1773479753
+523160298,523160298,"Give a person constructive criticism",0.0,1773479753
+523160298,523160298,"Give only praise without feedback",0.0,1773479753
+523160298,523160298,"Give a person credit for something",0.0,1773479753
+523160298,523160298,"Overlook or take credit for someone else's work",0.0,1773479753
+523160298,523160298,"Give a sincere compliment to the interlocutor",0.0,1773479753
+523160298,523160298,"Give a forced or insincere compliment",0.0,1773479753
+523160298,523160298,"Greet the other person",0.0,1773479753
+523160298,523160298,"Ignore the other person or remain silent",0.0,1773479753
+523160298,523160298,"Help a person restore their confidence",0.0,1773479753
+523160298,523160298,"Undermine a person's confidence",0.0,1773479753
+523160298,523160298,"Inspire a person in something",0.0,1773479753
+523160298,523160298,"Discourage or demotivate a person",0.0,1773479753
+523160298,523160298,"Invite a peer to share thoughts on something",1.5,1773479753
+523160298,523160298,"Exclude a peer from the discussion",0.0,1773479753
+523160298,523160298,"Maintain a friendly and approachable tone",1.5,1773479753
+523160298,523160298,"Use a cold or hostile tone",0.0,1773479753
+523160298,523160298,"Make something clearer to understanding",0.0,1773479753
+523160298,523160298,"Make something more confusing or obscure",0.0,1773479753
+523160298,523160298,"Motivate a person for something",0.0,1773479753
+523160298,523160298,"Discourage or demoralize a person",0.0,1773479753
+523160298,523160298,"Offer a compromise to a person",0.0,1773479753
+523160298,523160298,"Offer a sincere apology to a person",0.0,1773479753
+523160298,523160298,"Refuse to acknowledge wrongdoing",0.0,1773479753
+523160298,523160298,"Offer an opinion to a person",0.0,1773479753
+523160298,523160298,"Withhold or refuse to share an opinion",0.0,1773479753
+523160298,523160298,"Offer assistance to a person",0.0,1773479753
+523160298,523160298,"Refuse to help or ignore a person's need",0.0,1773479753
+523160298,523160298,"Offer comfort to a person",0.0,1773479753
+523160298,523160298,"Dismiss or ignore a person's distress",0.0,1773479753
+523160298,523160298,"Offer condolences to a person",0.0,1773479753
+523160298,523160298,"Ignore or downplay a person's loss",0.0,1773479753
+523160298,523160298,"Offer constructive feedback to a person",0.0,1773479753
+523160298,523160298,"Give vague or unhelpful feedback",0.0,1773479753
+523160298,523160298,"Offer emotional support to a person",0.0,1773479753
+523160298,523160298,"Show indifference to a person's emotional state",0.0,1773479753
+523160298,523160298,"Offer forgiveness to a person",0.0,1773479753
+523160298,523160298,"Hold a grudge and refuse to forgive",0.0,1773479753
+523160298,523160298,"Offer help to a person",0.0,1773479753
+523160298,523160298,"Ignore a person's difficulties and refuse to assist",0.0,1773479753
+523160298,523160298,"Offer mentorship to a person",0.0,1773479753
+523160298,523160298,"Withhold guidance or refuse to mentor",0.0,1773479753
+523160298,523160298,"Offer reassurance to a person",0.0,1773479753
+523160298,523160298,"Instill doubt or insecurity in a person",0.0,1773479753
+523160298,523160298,"Offer sincere praise to a person",0.0,1773479753
+523160298,523160298,"Criticize or belittle a person",0.0,1773479753
+523160298,523160298,"Offer solidarity to a person",0.0,1773479753
+523160298,523160298,"Distance oneself or show indifference",0.0,1773479753
+523160298,523160298,"Offer to mediate a conflict",0.0,1773479753
+523160298,523160298,"Escalate or ignore the conflict",0.0,1773479753
+523160298,523160298,"Persuade a person to change their perspective",0.0,1773479753
+523160298,523160298,"Discourage open-mindedness and reinforce rigid beliefs",0.0,1773479753
+523160298,523160298,"Persuade another person to agree",0.0,1773479753
+523160298,523160298,"Encourage a person to maintain their original stance",0.0,1773479753
+523160298,523160298,"Provide a hint to another person",0.0,1773479753
+523160298,523160298,"Withhold helpful guidance or mislead",0.0,1773479753
+523160298,523160298,"Provide a person with information",0.0,1773479753
+523160298,523160298,"Withhold or distort information",0.0,1773479753
+523160298,523160298,"Provide emotional support to the interlocutor",0.0,1773479753
+523160298,523160298,"Dismiss or invalidate a person's emotions",0.0,1773479753
+523160298,523160298,"Respect a person's personal boundaries",0.0,1773479753
+523160298,523160298,"Disregard or violate a person's boundaries",0.0,1773479753
+523160298,523160298,"Seek compromise with a person",0.0,1773479753
+523160298,523160298,"Share excitement with the interlocutor",0.0,1773479753
+523160298,523160298,"Remain indifferent or dismiss another person's excitement",0.0,1773479753
+523160298,523160298,"Share knowledge with a person",0.0,1773479753
+523160298,523160298,"Withhold knowledge or refuse to share information",0.0,1773479753
+523160298,523160298,"Share positive emotions with the interlocutor",0.0,1773479753
+523160298,523160298,"Express negativity or indifference",0.0,1773479753
+523160298,523160298,"Show empathy towards the interlocutor",0.0,1773479753
+523160298,523160298,"Dismiss or invalidate the interlocutor's feelings",0.0,1773479753
+523160298,523160298,"Show loyalty to a person",0.0,1773479753
+523160298,523160298,"Betray or act disloyally toward a person",0.0,1773479753
+523160298,523160298,"Show patience to a person",0.0,1773479753
+523160298,523160298,"React with frustration or impatience",0.0,1773479753
+523160298,523160298,"Thank the other person for something",0.0,1773479753
+523160298,523160298,"Overlook or fail to acknowledge another person's efforts",0.0,1773479753
+523160298,523160298,"Use humor in a conversation",1.5,1773479753
+523160298,523160298,"Maintain a serious or rigid demeanor",0.0,1773479753
+523160298,523160298,"Use a respectful tone during conversation",0.0,1773479753
+523160298,523160298,"Use a harsh or dismissive tone",0.0,1773479753
+523160298,523160298,"Independently make a decision",0.0,1773479753
+523160298,523160298,"Avoid making a decision",0.0,1773479753
+523160298,523160298,"Provide helpful suggestions",0.0,1773479753
+523160298,523160298,"Force the other person to find a solution alone",0.0,1773479753
+523160298,523160298,"Clearly explain the details",0.0,1773479753
+523160298,523160298,"Refuse to explain anything",0.0,1773479753
+523160298,523160298,"Offer assistance when needed",0.0,1773479753
+523160298,523160298,"Refuse to help",0.0,1773479753
+523160298,523160298,"Stand by one's opinion",0.0,1773479753
+523160298,523160298,"Give up one's opinion easily",0.0,1773479753
+523160298,523160298,"Recognize the importance of the details",0.0,1773479753
+523160298,523160298,"Ignore or dismiss the details",0.0,1773479753
+523160298,523160298,"Respond in an optimistic way",0.0,1773479753
+523160298,523160298,"Respond in a pessimistic way",0.0,1773479753
+523160298,523160298,"Acknowledge the other person's point",0.0,1773479753
+523160298,523160298,"Overlook or deny the point",0.0,1773479753
+523160298,523160298,"Demonstrate genuine interest",0.0,1773479753
+523160298,523160298,"Show disinterest or boredom",0.0,1773479753
+523160298,523160298,"Address the doubt with clarity and respect",0.0,1773479753
+523160298,523160298,"Respond with condescension or avoidance",0.0,1773479753
+523160298,523160298,"Openly share one's feelings",0.0,1773479753
+523160298,523160298,"Hide or suppress feelings",0.0,1773479753
+523160298,523160298,"Contribute related ideas to the discussion",0.0,1773479753
+523160298,523160298,"Withhold ideas or stay silent",0.0,1773479753
+523160298,523160298,"Clarify the reasons for skepticism",0.0,1773479753
+523160298,523160298,"Reinforce confusion or ambiguity",0.0,1773479753
+523160298,523160298,"Seek further guidance",0.0,1773479753
+523160298,523160298,"Pretend to understand or avoid asking",0.0,1773479753
+523160298,523160298,"Acknowledge the person's opinion",0.0,1773479753
+523160298,523160298,"Disregard or dismiss the opinion",0.0,1773479753
+523160298,523160298,"Express a sense of relief",0.0,1773479753
+523160298,523160298,"Show continued tension or stress",0.0,1773479753
+523160298,523160298,"Take the new perspective into consideration",0.0,1773479753
+523160298,523160298,"Reject the new perspective",0.0,1773479753
+523160298,523160298,"Express agreement clearly",0.0,1773479753
+523160298,523160298,"Express disagreement",0.0,1773479753
+523160298,523160298,"Ask for a person's opinion",0.0,1773479753
+523160298,523160298,"Dismiss or ignore a person's opinion",0.0,1773479753
+523160298,523160298,"Ask for acknowledgment",0.0,1773479753
+523160298,523160298,"Deny the need for acknowledgment",0.0,1773479753
+523160298,523160298,"Ask for apology",0.0,1773479753
+523160298,523160298,"Refuse to address wrongdoing or let it go silently",0.0,1773479753
+523160298,523160298,"Attempt to restore dialogue respectfully",0.0,1773479753
+523160298,523160298,"End or avoid dialogue abruptly",0.0,1773479753
+523160298,523160298,"Engage in small talk with a person",0.0,1773479753
+523160298,523160298,"Avoid small talk or remain silent",0.0,1773479753
+523160298,523160298,"Explain one's actual thoughts or feelings",0.0,1773479753
+523160298,523160298,"Refuse to explain thoughts or feelings",0.0,1773479753
+523160298,523160298,"Express emotional resilience",0.0,1773479753
+523160298,523160298,"Show emotional fragility",0.0,1773479753
+523160298,523160298,"Hold a person accountable",0.0,1773479753
+523160298,523160298,"Avoid responsibility or ignore it",0.0,1773479753
+523160298,523160298,"Insist on starting a discussion",0.0,1773479753
+523160298,523160298,"Refuse to talk or shut down communication",0.0,1773479753
+523160298,523160298,"Reassert one's self-worth calmly",0.0,1773479753
+523160298,523160298,"Undermine one's own worth",0.0,1773479753
+523160298,523160298,"Seek emotional support",0.0,1773479753
+523160298,523160298,"Withdraw emotionally or refuse to ask for support",0.0,1773479753
+523160298,523160298,"Set personal boundaries clearly",0.0,1773479753
+523160298,523160298,"Ignore the personal boundaries",0.0,1773479753
+523160298,523160298,"Try to reestablish emotional connection",0.0,1773479753
+523160298,523160298,"Create emotional distance or avoid reconnecting",0.0,1773479753
+523160298,523160298,"Accept responsibility for an action",0.0,1773479753
+523160298,523160298,"Shift blame onto others",0.0,1773479753

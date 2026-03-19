@@ -81,3 +81,4 @@ async def rating_prompt(from_letter: str, to_letter: str, dialog_summary: str) -
         return 8
     val = int(m.group(0))
     return max(1, min(10, val))
+

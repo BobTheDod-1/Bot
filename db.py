@@ -74,14 +74,45 @@ def init_db():
 
     # Оценки собеседников (анкета 1–10)
     cur.execute(
+    """
+    CREATE TABLE IF NOT EXISTS survey_ratings (
+        id INTEGER PRIMARY KEY AUTOINCREMENT,
+        session_id INTEGER,
+        from_user_id INTEGER,
+        to_user_id INTEGER,
+        rating INTEGER,
+        answered_at INTEGER,
+        human_likelihood INTEGER,
+        leadership INTEGER
+    )
+    """
+    )
+
+        # --- моральные отношения (вектор интенсий) ---
+    cur.execute(
         """
-        CREATE TABLE IF NOT EXISTS survey_ratings (
-            id INTEGER PRIMARY KEY AUTOINCREMENT,
-            session_id INTEGER,
-            from_user_id INTEGER,
-            to_user_id INTEGER,
-            rating INTEGER,
-            answered_at INTEGER
+        CREATE TABLE IF NOT EXISTS moral_relations (
+            from_virtual_id INTEGER NOT NULL,
+            to_virtual_id   INTEGER NOT NULL,
+            emotion_name    TEXT    NOT NULL,
+            value           REAL    NOT NULL,
+            updated_at      INTEGER NOT NULL,
+            PRIMARY KEY (from_virtual_id, to_virtual_id, emotion_name)
+        )
+        """
+    )
+
+    # --- инверсии / резкие изменения интенсий (опционально) ---
+    cur.execute(
+        """
+        CREATE TABLE IF NOT EXISTS moral_inversions (
+            id             INTEGER PRIMARY KEY AUTOINCREMENT,
+            from_virtual_id INTEGER NOT NULL,
+            to_virtual_id   INTEGER NOT NULL,
+            emotion_name    TEXT    NOT NULL,
+            old_value      REAL    NOT NULL,
+            new_value      REAL    NOT NULL,
+            changed_at     INTEGER NOT NULL
         )
         """
     )
@@ -258,18 +289,43 @@ def log_session_message(
     conn.close()
 
 
-def save_rating(session_id: int, from_user_id: int, to_user_id: int, rating: int, answered_at: int):
+def save_rating(
+    session_id: int,
+    from_user_id: int,
+    to_user_id: int,
+    rating: int,
+    answered_at: int,
+    human_likelihood: int | None = None,
+    leadership: int | None = None,
+):
     conn = get_conn()
     cur = conn.cursor()
     cur.execute(
         """
-        INSERT INTO survey_ratings (session_id, from_user_id, to_user_id, rating, answered_at)
-        VALUES (?, ?, ?, ?, ?)
+        INSERT INTO survey_ratings (
+            session_id,
+            from_user_id,
+            to_user_id,
+            rating,
+            answered_at,
+            human_likelihood,
+            leadership
+        )
+        VALUES (?, ?, ?, ?, ?, ?, ?)
         """,
-        (session_id, from_user_id, to_user_id, rating, answered_at),
+        (
+            session_id,
+            from_user_id,
+            to_user_id,
+            rating,
+            answered_at,
+            human_likelihood,
+            leadership,
+        ),
     )
     conn.commit()
     conn.close()
+
 
 # ---- буквы пользователей ----
 
@@ -349,3 +405,84 @@ def get_letters_by_table_from_users() -> dict[str, list[str]]:
     for table_name, letter in rows:
         result.setdefault(table_name, []).append(letter)
     return result
+
+# ---- moral relations ----
+
+def load_moral_relation_vector(
+    from_virtual_id: int,
+    to_virtual_id: int,
+    size: int,
+) -> np.ndarray:
+    import numpy as np
+    from emotions.models import EMOTIONS 
+
+    conn = get_conn()
+    cur = conn.cursor()
+    cur.execute(
+        """
+        SELECT emotion_name, value
+        FROM moral_relations
+        WHERE from_virtual_id = ? AND to_virtual_id = ?
+        """,
+        (from_virtual_id, to_virtual_id),
+    )
+    rows = cur.fetchall()
+    conn.close()
+
+    vec = np.zeros(size, dtype=float)
+    idx_map = {e: i for i, e in enumerate(EMOTIONS)}
+    for emotion_name, value in rows:
+        idx = idx_map.get(emotion_name)
+        if idx is not None:
+            vec[idx] = float(value)
+    return vec
+
+
+def upsert_moral_relation(
+    from_virtual_id: int,
+    to_virtual_id: int,
+    emotion_name: str,
+    value: float,
+    updated_at: int,
+    old_value: float | None = None,
+):
+    conn = get_conn()
+    cur = conn.cursor()
+    cur.execute(
+        """
+        INSERT INTO moral_relations (from_virtual_id, to_virtual_id, emotion_name, value, updated_at)
+        VALUES (?, ?, ?, ?, ?)
+        ON CONFLICT(from_virtual_id, to_virtual_id, emotion_name)
+        DO UPDATE SET value = excluded.value,
+                      updated_at = excluded.updated_at
+        """,
+        (from_virtual_id, to_virtual_id, emotion_name, value, updated_at),
+    )
+
+    # лог инверсий/резких изменений, если нужно
+    if old_value is not None and old_value * value < 0:
+        cur.execute(
+            """
+            INSERT INTO moral_inversions
+                (from_virtual_id, to_virtual_id, emotion_name, old_value, new_value, changed_at)
+            VALUES (?, ?, ?, ?, ?, ?)
+            """,
+            (from_virtual_id, to_virtual_id, emotion_name, old_value, value, updated_at),
+        )
+
+    conn.commit()
+    conn.close()
+
+
+def delete_moral_relations_for_user(user_id: int):
+    conn = get_conn()
+    cur = conn.cursor()
+    cur.execute(
+        """
+        DELETE FROM moral_relations
+        WHERE from_virtual_id = ? OR to_virtual_id = ?
+        """,
+        (user_id, user_id),
+    )
+    conn.commit()
+    conn.close()

@@ -1,7 +1,10 @@
+# main.py
 import asyncio
+import random
+from keyboards import rating_keyboard_step
 import time
-from typing import List
-
+from typing import List, Dict
+from utils.gpt_client import choose_table_prompt
 from aiogram import Bot, Dispatcher, F
 from aiogram.client.default import DefaultBotProperties
 from aiogram.enums import ParseMode
@@ -10,13 +13,20 @@ from aiogram.types import Message, CallbackQuery
 from aiogram.fsm.context import FSMContext
 from aiogram.fsm.storage.memory import MemoryStorage
 from aiogram.exceptions import TelegramBadRequest
-
-from config import BOT_TOKEN, TABLE_SIZE, TABLES
+from utils.gpt_client import rating_prompt
+from config import (
+    BOT_TOKEN,
+    TABLE_SIZE,
+    TABLES,
+    AI_SIMPLE_PLAYERS,
+    AI_MORAL_PLAYERS,
+)
 from keyboards import lobby_keyboard, rating_keyboard
 from states import ChatStates
 import db
 from session_manager import SessionManager
-from ai_player import AI_INSTANCES, AI_USER_IDS
+from ai_player_simple import build_simple_ai_users, SimpleAIPlayer
+from ai_player_moral import build_moral_ai_users, MoralAIPlayer
 
 bot = Bot(
     token=BOT_TOKEN,
@@ -25,13 +35,82 @@ bot = Bot(
 dp = Dispatcher(storage=MemoryStorage())
 session_manager = SessionManager()
 
+SIMPLE_AI: Dict[int, SimpleAIPlayer] = {}
+MORAL_AI: Dict[int, MoralAIPlayer] = {}
+# ... все импорты, SIMPLE_AI/MORAL_AI, init_ai_users, ai_seed_lobby ...
+
+async def trigger_ai_round(session_info):
+    """
+    Один раунд общения между агентами за столом, если нет людей.
+    Стартовую фразу инициирует только простой (DeepSeek) агент.
+    """
+    participants = session_info.participants
+
+    # только простые агенты могут инициировать
+    simple_agent_ids = [uid for uid in participants if uid in SIMPLE_AI]
+
+    # отвечать могут любые агенты (простые + моральные)
+    agent_ids = [uid for uid in participants if uid < 0]
+
+    if len(simple_agent_ids) == 0 or len(agent_ids) < 2:
+        return
+
+    initiator_id = simple_agent_ids[0]  # гарантированно простой агент
+    text = "Ну что, как тебе эта виртуальная встреча?"  # стартовая фраза
+
+    sent_at = int(time.time())
+    for pid in participants:
+        if pid == initiator_id:
+            continue
+        db.log_session_message(
+            session_id=session_info.session_id,
+            from_user_id=initiator_id,
+            to_user_id=pid,
+            text=text,
+            sent_at=sent_at,
+        )
+
+    for pid in agent_ids:
+        if pid == initiator_id:
+            continue
+
+        if pid in SIMPLE_AI:
+            ai_player = SIMPLE_AI[pid]
+            ai_reply = await ai_player.on_message(
+                table_session_id=session_info.session_id,
+                from_user_id=initiator_id,
+                text=text,
+            )
+        elif pid in MORAL_AI:
+            ai_player = MORAL_AI[pid]
+            ai_reply = await ai_player.on_message(
+                session_id=session_info.session_id,
+                from_user_id=initiator_id,
+                text=text,
+                participants=participants,
+            )
+        else:
+            continue
+
+        reply_time = int(time.time())
+        for target_id in participants:
+            if target_id == pid:
+                continue
+            db.log_session_message(
+                session_id=session_info.session_id,
+                from_user_id=pid,
+                to_user_id=target_id,
+                text=ai_reply,
+                sent_at=reply_time,
+            )
 
 def init_ai_users():
-    """
-    Регистрируем всех агентов в таблице users и выдаём им буквы.
-    user_id для агентов отрицательные, в AI_USER_IDS.
-    """
-    for uid in AI_USER_IDS:
+    global SIMPLE_AI, MORAL_AI
+
+    SIMPLE_AI = build_simple_ai_users(AI_SIMPLE_PLAYERS)
+    MORAL_AI = build_moral_ai_users(AI_MORAL_PLAYERS, start_user_id=-101)
+
+    for uid in list(SIMPLE_AI.keys()) + list(MORAL_AI.keys()):
         db.upsert_user(
             user_id=uid,
             username=f"ai_{abs(uid)}",
@@ -40,21 +119,15 @@ def init_ai_users():
         )
         db.assign_new_letter_if_needed(uid)
 
-
 async def ai_seed_lobby():
-    """
-    Рассаживаем агентов по столам в лобби.
-    Простой вариант: крутим по TABLES циклом и кладём по одному агенту.
-    """
-    if not TABLES:
+    all_ai_ids = list(SIMPLE_AI.keys()) + list(MORAL_AI.keys())
+    if not all_ai_ids or not TABLES:
         return
-    table_count = len(TABLES)
     now = int(time.time())
-    for idx, uid in enumerate(AI_USER_IDS):
-        table_name = TABLES[idx % table_count]
+    for uid in all_ai_ids:
+        table_name = random.choice(TABLES) 
         db.remove_from_lobby(uid)
         db.add_to_lobby(uid, table_name, now)
-
 
 async def start_session_for_table(table_name: str, user_ids: List[int]):
     started_at = int(time.time())
@@ -64,17 +137,82 @@ async def start_session_for_table(table_name: str, user_ids: List[int]):
 
     session_info = session_manager.create_session(session_id, table_name, user_ids)
 
+    # сообщения людям — как было
     for uid in user_ids:
-        # только реальным людям шлём Telegram-сообщение
         if uid > 0:
             role = db.get_user_letter_or_id(uid)
             await bot.send_message(
                 uid,
                 f"Вы за столом <b>{table_name}</b>.\n"
                 f"Ваша буква: <b>{role}</b>.\n"
-                f"У вас есть 5 минут, чтобы пообщаться с собеседником.\n"
+                f"У вас есть 5 минут, чтобы пообщаться с собеседниками.\n"
                 f"Пишите сообщения прямо сюда, их увидят только участники этого стола.",
             )
+
+    # ==== НОВОЕ: старт диалога для чисто-агентских столов ====
+    if all(uid < 0 for uid in user_ids):
+        # берём любого simple-агента за столом инициатором
+        simple_ids = [uid for uid in user_ids if uid in SIMPLE_AI]
+        if simple_ids:
+            initiator_id = simple_ids[0]
+            ai_player = SIMPLE_AI[initiator_id]
+
+            # первая реплика по специальному стартовому промпту
+            first_text = await ai_player.on_message(
+                table_session_id=session_id,
+                from_user_id=initiator_id,
+                text="",
+                is_dialog_start=True,
+            )
+            sent_at = int(time.time())
+
+            # логируем как обычное сообщение инициатора всем другим
+            for pid in user_ids:
+                if pid == initiator_id:
+                    continue
+                db.log_session_message(
+                    session_id=session_id,
+                    from_user_id=initiator_id,
+                    to_user_id=pid,
+                    text=first_text,
+                    sent_at=sent_at,
+                )
+
+            # теперь даём ответить остальным агентам на это сообщение
+            participants = session_info.participants
+            for pid in participants:
+                if pid == initiator_id:
+                    continue
+                if pid in SIMPLE_AI:
+                    agent = SIMPLE_AI[pid]
+                    reply = await agent.on_message(
+                        table_session_id=session_id,
+                        from_user_id=initiator_id,
+                        text=first_text,
+                    )
+                elif pid in MORAL_AI:
+                    agent = MORAL_AI[pid]
+                    reply = await agent.on_message(
+                        session_id=session_id,
+                        from_user_id=initiator_id,
+                        text=first_text,
+                        participants=participants,
+                    )
+                else:
+                    continue
+
+                reply_time = int(time.time())
+                for target_id in participants:
+                    if target_id == pid:
+                        continue
+                    db.log_session_message(
+                        session_id=session_id,
+                        from_user_id=pid,
+                        to_user_id=target_id,
+                        text=reply,
+                        sent_at=reply_time,
+                    )
+    # ==== конец блока старта диалога ====
 
     delay = session_info.finishes_at - started_at
     asyncio.create_task(finish_session_later(session_info.session_id, delay=delay))
@@ -83,7 +221,6 @@ async def start_session_for_table(table_name: str, user_ids: List[int]):
 async def finish_session_later(session_id: int, delay: int):
     await asyncio.sleep(delay)
     await finish_session(session_id)
-
 
 async def finish_session(session_id: int):
     finished_at = int(time.time())
@@ -94,7 +231,7 @@ async def finish_session(session_id: int):
         session_manager.mark_finished(session_id)
         return
 
-    # Анкеты рассылаем только реальным людям (user_id > 0)
+    # Анкеты реальным людям
     for uid in participants:
         if uid <= 0:
             continue
@@ -105,11 +242,11 @@ async def finish_session(session_id: int):
 
         for target_id in others:
             letter = db.get_user_letter_or_id(target_id)
-            kb = rating_keyboard(session_id, target_id)
+            kb = rating_keyboard_step("rate", session_id, target_id)
             await bot.send_message(
                 uid,
                 f"Время общения за столом вышло.\n"
-                f"Оцените, насколько вам было приятно общаться с участником <b>{letter}</b> по шкале от 1 до 10:",
+                f"Оцените, насколько вам было приятно общаться с участником <b>{letter}</b> по шкале 1–10:",
                 reply_markup=kb,
             )
 
@@ -118,10 +255,32 @@ async def finish_session(session_id: int):
             "После того как оцените собеседников, вы можете выбрать новый стол в лобби.",
         )
 
-    # тут можно добавить автогенерацию оценок от агентов (save_rating), если нужно
+    for uid in participants:
+        if uid >= 0:
+            continue  # только агенты
+
+        others = [p for p in participants if p != uid]
+        if not others:
+            continue
+
+        for target_id in others:
+            from_letter = db.get_user_letter_or_id(uid)
+            to_letter = db.get_user_letter_or_id(target_id)
+            rating = await rating_prompt(from_letter, to_letter, dialog_summary="")
+            db.save_rating(session_id, uid, target_id, rating, finished_at)
 
     session_manager.mark_finished(session_id)
 
+    # Возвращаем агентов в лобби
+    now = int(time.time())
+    for uid in participants:
+        if uid >= 0:
+            continue
+        if not TABLES:
+            continue
+        table_name = random.choice(TABLES)
+        db.remove_from_lobby(uid)
+        db.add_to_lobby(uid, table_name, now)
 
 @dp.message(CommandStart())
 async def cmd_start(message: Message, state: FSMContext):
@@ -143,7 +302,6 @@ async def cmd_start(message: Message, state: FSMContext):
         reply_markup=lobby_keyboard(),
     )
 
-
 @dp.callback_query(F.data == "leave_lobby")
 async def on_leave_lobby(callback: CallbackQuery, state: FSMContext):
     user = callback.from_user
@@ -159,9 +317,15 @@ async def on_leave_lobby(callback: CallbackQuery, state: FSMContext):
             raise
     await callback.answer("Вы покинули стол", show_alert=False)
 
-
 @dp.callback_query(F.data.startswith("table:"))
 async def on_table_selected(callback: CallbackQuery, state: FSMContext):
+    # СНАЧАЛА быстро отвечаем Telegram'у
+    try:
+        await callback.answer()
+    except TelegramBadRequest:
+        # если уже истёк таймаут — просто игнорируем
+        pass
+
     table_name = callback.data.split(":", 1)[1]
     user = callback.from_user
 
@@ -195,23 +359,103 @@ async def on_table_selected(callback: CallbackQuery, state: FSMContext):
     if len(waiting) == TABLE_SIZE:
         await start_session_for_table(table_name, waiting)
 
-    await callback.answer()
-
 
 @dp.callback_query(F.data.startswith("rate:"))
-async def on_rating(callback: CallbackQuery, state: FSMContext):
+async def on_rating_base(callback: CallbackQuery, state: FSMContext):
+    """
+    Шаг 1: приятность общения (rating).
+    После ответа спрашиваем: насколько вероятно, что собеседник был человеком.
+    """
     parts = callback.data.split(":")
     session_id = int(parts[1])
     target_id = int(parts[2])
     score = int(parts[3])
     user_id = callback.from_user.id
 
-    answered_at = int(time.time())
-    db.save_rating(session_id, user_id, target_id, score, answered_at)
+    # сохраняем промежуточно в state
+    await state.update_data(
+        rating_session_id=session_id,
+        rating_target_id=target_id,
+        rating_value=score,
+    )
 
     await callback.message.edit_text(
-        "Спасибо за оценку! Если есть ещё участники для оценки, вопросы уже отправлены.",
+        "Спасибо!\n"
+        "Теперь оцените, насколько вероятно, что ваш собеседник был человеком (1–10):",
+        reply_markup=rating_keyboard_step("ratehuman", session_id, target_id),
     )
+    await callback.answer()
+
+
+@dp.callback_query(F.data.startswith("ratehuman:"))
+async def on_rating_human(callback: CallbackQuery, state: FSMContext):
+    """
+    Шаг 2: вероятность, что собеседник был человеком.
+    После ответа спрашиваем про лидерские качества.
+    """
+    parts = callback.data.split(":")
+    session_id = int(parts[1])
+    target_id = int(parts[2])
+    human_score = int(parts[3])
+
+    # обновляем state
+    await state.update_data(
+        human_likelihood_value=human_score,
+    )
+
+    await callback.message.edit_text(
+        "Спасибо!\n"
+        "И последний вопрос: как вы бы оценили лидерские качества вашего собеседника (1–10)?",
+        reply_markup=rating_keyboard_step("ratelead", session_id, target_id),
+    )
+    await callback.answer()
+
+
+@dp.callback_query(F.data.startswith("ratelead:"))
+async def on_rating_lead(callback: CallbackQuery, state: FSMContext):
+    """
+    Шаг 3: лидерские качества.
+    Здесь уже сохраняем всё в БД и возвращаем в лобби.
+    """
+    parts = callback.data.split(":")
+    session_id = int(parts[1])
+    target_id = int(parts[2])
+    lead_score = int(parts[3])
+    user_id = callback.from_user.id
+
+    data = await state.get_data()
+    base_rating = int(data.get("rating_value", 0))
+    human_likelihood = int(data.get("human_likelihood_value", 0))
+
+    answered_at = int(time.time())
+    db.save_rating(
+        session_id=session_id,
+        from_user_id=user_id,
+        to_user_id=target_id,
+        rating=base_rating,
+        answered_at=answered_at,
+        human_likelihood=human_likelihood,
+        leadership=lead_score,
+    )
+
+    # очищаем временные данные
+    await state.update_data(
+        rating_session_id=None,
+        rating_target_id=None,
+        rating_value=None,
+        human_likelihood_value=None,
+    )
+
+    await callback.message.edit_text(
+        "Спасибо за ответы!",
+    )
+
+    await state.set_state(ChatStates.IN_LOBBY)
+    await callback.message.answer(
+        "Вы вернулись в лобби.\nВыберите стол для следующего диалога:",
+        reply_markup=lobby_keyboard(),
+    )
+
     await callback.answer()
 
 
@@ -267,16 +511,26 @@ async def all_messages(message: Message, state: FSMContext):
         for pid in participants:
             if pid >= 0:
                 continue  # только агенты
-            ai_player = AI_INSTANCES.get(pid)
-            if not ai_player:
+
+            if pid in SIMPLE_AI:
+                ai_player = SIMPLE_AI[pid]
+                ai_reply = await ai_player.on_message(
+                    table_session_id=session_info.session_id,
+                    from_user_id=user.id,
+                    text=text,
+                )
+            elif pid in MORAL_AI:
+                ai_player = MORAL_AI[pid]
+                ai_reply = await ai_player.on_message(
+                    session_id=session_info.session_id,
+                    from_user_id=user.id,
+                    text=text,
+                    participants=participants,
+                )
+            else:
                 continue
-            ai_reply = await ai_player.on_message(
-                table_session_id=session_info.session_id,
-                from_user_id=user.id,
-                text=text,
-            )
+
             reply_time = int(time.time())
-            # лог ответа агента
             for human_id in participants:
                 if human_id <= 0:
                     continue
@@ -302,15 +556,13 @@ async def all_messages(message: Message, state: FSMContext):
         reply_markup=lobby_keyboard(),
     )
 
-
 async def main():
     db.init_db()
     init_ai_users()
-    await ai_seed_lobby()  # рассадили агентов по столам
+    await ai_seed_lobby()
 
     print("Bot started")
     await dp.start_polling(bot)
-
 
 if __name__ == "__main__":
     asyncio.run(main())
